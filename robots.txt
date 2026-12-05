@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/sitemap.xml
