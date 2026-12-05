@@ -1,0 +1,5 @@
+opencv-python-headless
+mediapipe
+rembg[cpu]
+pillow
+numpy
