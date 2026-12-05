@@ -1,9 +1,231 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+  </url>
+  <url>
+    <loc>https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"/>
   </url>
 </urlset>

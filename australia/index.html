@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<!--
+  Page TEMPLATE. tools/build-pages.mjs turns it into one static page per country
+  and language (dist/index.html, dist/poland/index.html, ...). Placeholders are
+  written with double curly braces: a plain name for a value, "t:" plus a key for
+  translated text, and "html:" plus a name for raw HTML built by the generator.
+-->
+<html lang="en-AU" data-country="AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Australia Passport Photo Maker – 35×45 mm, Free</title>
+  <meta name="description" content="Make a Australia passport photo online: 35×45 mm, head 32–36 mm, plain light-coloured background. Free, checks every rule, nothing leaves your device." />
+  <link rel="canonical" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <meta name="robots" content="index, follow" />
+  <link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/" />
+  <link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/" />
+  <link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/" />
+  <link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/" />
+  <link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/" />
+  <link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/" />
+  <link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/" />
+  <link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Australia Passport Photo Maker – 35×45 mm, Free" />
+  <meta property="og:description" content="Make a Australia passport photo online: 35×45 mm, head 32–36 mm, plain light-coloured background. Free, checks every rule, nothing leaves your device." />
+  <meta property="og:url" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <meta property="og:site_name" content="Passport Photo Studio" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Free Passport Photo Maker: biometric photos for 12 countries, with a 35 by 45 mm photo frame showing head height and eye line measurements" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Australia Passport Photo Maker – 35×45 mm, Free" />
+  <meta name="twitter:description" content="Make a Australia passport photo online: 35×45 mm, head 32–36 mm, plain light-coloured background. Free, checks every rule, nothing leaves your device." />
+  <meta name="twitter:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Passport Photo Studio","url":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/","description":"Free online passport photo maker and validator with biometric specs for 12 countries. Face detection and background removal run in your browser; nothing is uploaded.","inLanguage":"en-AU","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"},{"@type":"ListItem","position":2,"name":"Australia","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/"}]}]</script>
+
+  <!-- Cross-origin isolation on GitHub Pages: a tiny service worker adds the COOP/COEP
+       headers Pages cannot send, enabling multithreaded WebAssembly for background
+       removal. Reloads at most once; add ?nosw to the URL to switch it off. -->
+  <script>
+  (function () {
+    var sw = navigator.serviceWorker;
+    if (!sw || !window.isSecureContext) return;
+    if (/[?&]nosw\b/.test(location.search)) {
+      sw.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+      return;
+    }
+    if (self.crossOriginIsolated) return;           // already isolated (e.g. real headers)
+    function reloadOnce() {
+      var last = Number(sessionStorage.getItem('coiReload') || 0);
+      if (Date.now() - last < 5000) return;          // never loop
+      sessionStorage.setItem('coiReload', String(Date.now()));
+      location.reload();
+    }
+    sw.addEventListener('controllerchange', reloadOnce);   // first visit: worker took over
+    sw.register('../coi-sw.js').then(function (reg) {
+      if (reg.active && !sw.controller) reloadOnce();       // e.g. after a hard refresh
+    }).catch(function () { /* unsupported or blocked: the app falls back gracefully */ });
+  })();
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/style.min.css" />
+
+  <!-- Import map: the IMGly background remover dynamically imports the bare
+       specifier "onnxruntime-web"; resolve it to the self-contained CDN ESM
+       bundles (wasm inlined, so no extra file fetches). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
+      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="2" width="18" height="20" rx="2" />
+          <circle cx="12" cy="9" r="3.4" />
+          <path d="M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6" />
+        </svg>
+        <div>
+          <h1>Free Australia Passport Photo Maker</h1>
+          <p>Biometric photos for 12 countries · 100% free · nothing uploaded</p>
+        </div>
+      </div>
+      <div id="modelStatus" class="status-chip idle" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="modelStatusText">Ready · models load when you add a photo</span>
+      </div>
+    </header>
+
+    <!-- Intro (visible, crawlable) + jump links -->
+    <div class="seo-intro">
+      <p>Generate a compliant biometric passport photo in seconds, completely free! No account and no upload needed. The tool detects your face, removes the background, crops to the exact biometric frame and checks every requirement. Everything runs locally in your browser. <strong class="privacy-note">Your photo is never sent to any server.</strong></p>
+      <div class="info-links">
+        <a class="btn" href="#tips">📷 How to take a good photo</a>
+        <a class="btn ghost" href="#countries">🌍 Supported countries &amp; sizes</a>
+      </div>
+    </div>
+    <noscript><p class="env-note">This tool needs JavaScript to run in your browser.</p></noscript>
+
+    <!-- ================= Upload ================= -->
+    <section id="uploadSection" class="card upload-card">
+      <!-- Blocks the tool (not the page) while the AI models download -->
+      <div id="loadingOverlay" class="loading-overlay hidden" role="status" aria-live="polite">
+        <div class="loading-box">
+          <div id="loadingSpinner" class="big-spinner" aria-hidden="true"></div>
+          <p id="loadingTitle" class="loading-title">Loading AI models…</p>
+          <p id="loadingDetail" class="loading-detail">Starting…</p>
+          <div class="progress-track"><div id="loadingBar" class="progress-fill"></div></div>
+          <p class="loading-note">The first visit downloads about 50 MB. After that the models are cached and the tool works offline. Your photos never leave this device.</p>
+          <div class="loading-actions">
+            <button id="loadingSkip" class="btn hidden" type="button">Continue without background removal</button>
+            <button id="loadingReload" class="btn primary hidden" type="button">Reload page</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Country picker -->
+      <div class="country-block">
+        <label class="country-label" for="countrySelect">Photo spec (country)</label>
+        <select id="countrySelect" class="country-select"></select>
+        <div id="countryInfo" class="country-info"></div>
+      </div>
+
+      <div id="dropZone" class="dropzone" tabindex="0" role="button">
+        <svg class="dz-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16V4m0 0l-4 4m4-4l4 4" />
+          <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+        </svg>
+        <p class="dz-title">Drop a photo here</p>
+        <p class="dz-hint">or <span class="link">click to browse</span> — JPEG / PNG, a clear frontal face works best</p>
+        <p class="dz-note">A DSLR portrait with a plain background gives the best result. Files are never uploaded anywhere.</p>
+        <input type="file" id="fileInput" accept="image/*" hidden />
+      </div>
+      <p id="envNote" class="env-note hidden" role="status"></p>
+    </section>
+
+    <!-- ================= Processing ================= -->
+    <section id="processingSection" class="card hidden">
+      <p class="section-label">Processing</p>
+      <ol class="steps" id="stepsList">
+        <li class="step" data-step="1">
+          <span class="step-icon"><span class="step-num">1</span></span>
+          <span class="step-label">Detecting face</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="2">
+          <span class="step-icon"><span class="step-num">2</span></span>
+          <span class="step-label">Removing background</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="3">
+          <span class="step-icon"><span class="step-num">3</span></span>
+          <span class="step-label">Cropping and framing</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="4">
+          <span class="step-icon"><span class="step-num">4</span></span>
+          <span class="step-label">Validating</span>
+          <span class="step-state"></span>
+        </li>
+      </ol>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+    </section>
+
+    <!-- ================= Results ================= -->
+    <section id="resultSection" class="hidden">
+      <div class="result-toolbar">
+        <p id="resultSummary" class="result-summary"></p>
+        <button id="newPhotoBtn" class="btn" type="button">✕ Clear &amp; add new photo</button>
+      </div>
+      <div class="result-grid">
+        <div class="card image-card">
+          <p class="section-label">Original</p>
+          <div class="image-frame orig">
+            <img id="originalPreview" alt="Original uploaded photo" />
+          </div>
+          <p id="originalMeta" class="image-meta"></p>
+        </div>
+        <div class="card image-card">
+          <p class="section-label">Passport photo <span id="sizeTag" class="tag">—</span></p>
+          <div class="image-frame result">
+            <canvas id="resultCanvas" width="827" height="1063"></canvas>
+          </div>
+          <p id="resultMeta" class="image-meta"></p>
+          <div class="button-row">
+            <button id="downloadBtn" class="btn primary" type="button" disabled>Download photo</button>
+            <button id="sheetBtn" class="btn" type="button" disabled>Print sheet</button>
+            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>Show measurements</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Validation report -->
+      <div class="card report-card">
+        <p class="section-label">Validation report</p>
+        <p class="report-sub">Every requirement of the selected country's passport photo spec, measured on the generated image. Head height is measured from the top of the hair; some authorities measure to the crown of the head, so if you have a lot of hair, check the result against your country's rules.</p>
+        <ul id="checksList" class="checks"></ul>
+        <p id="verdict" class="verdict"></p>
+      </div>
+    </section>
+
+    <!-- ================= Visible content (requirements, how it works, tips, FAQ, other countries) ================= -->
+    <section class="card content" id="requirements">
+      <h2>Australia passport photo requirements</h2>
+      <table class="req-table">
+        <tbody>
+          <tr><th scope="row">Photo size</th><td>35 × 45 mm</td></tr>
+          <tr><th scope="row">Head height (chin to top of head)</th><td>32–36 mm</td></tr>
+          <tr><th scope="row">Background used by this tool</th><td>plain light-coloured (#F4F4F4)</td></tr>
+          <tr><th scope="row">Output of this tool</th><td>827 × 1063 px at 600 DPI, JPEG under 2.5 MB</td></tr>
+          <tr><th scope="row">Official source</th><td><a href="https://guangzhou.consulate.gov.au/gzho/Passport_Photos.html" rel="noopener">Australian Government consulate guidance</a> (checked 2026-12-05)</td></tr>
+        </tbody>
+      </table>
+      <h3>What the official guidance says</h3>
+      <ul class="facts">
+        <li>Head size: 32–36 mm from the top of the head (not the hair) to the bottom of the chin.</li>
+        <li>Photo size between 35–40 mm wide and 45–50 mm high, so a standard 35 × 45 mm print fits.</li>
+        <li>Face and background must be free of shadows, the subject facing forward without head tilt, and no glasses.</li>
+        <li>Head coverings or hair must not cover the face.</li>
+      </ul>
+    </section>
+
+    <section class="card content" id="how">
+      <h2>How it works</h2>
+      <ol class="how-list">
+        <li>Choose your country and add a photo taken with a phone or camera.</li>
+        <li>The tool finds your face and the exact position of your chin and eyes.</li>
+        <li>It removes the background and replaces it with the colour your country requires.</li>
+        <li>It crops to the official frame and checks head size, margins, eye line, tilt, eyes and mouth. Then you download the photo or a print sheet.</li>
+      </ol>
+    </section>
+
+    <section class="card content" id="tips">
+      <h2>How to take a good passport photo</h2>
+      <p>A good source photo makes everything easier. A phone or a DSLR both work; what matters is light, distance and a plain wall.</p>
+      <svg class="setup-diagram" viewBox="0 0 360 230" role="img" aria-label="Top-down setup: a plain wall behind you, you standing 0.5 to 1 metre in front of it, the camera 1.5 to 2 metres away at eye height, and soft window light beside the camera">
+        <rect x="20" y="10" width="320" height="14" rx="3" fill="#dde5f5"/>
+        <text x="180" y="21" text-anchor="middle" font-size="10" fill="#5b6478">plain, light wall</text>
+        <circle cx="180" cy="95" r="16" fill="#1d4ed8"/>
+        <text x="180" y="99" text-anchor="middle" font-size="10" fill="#fff">you</text>
+        <path d="M262 24 V80" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="56" font-size="10" fill="#5b6478">0.5–1 m</text>
+        <rect x="165" y="190" width="30" height="20" rx="4" fill="#14213d"/>
+        <circle cx="180" cy="200" r="5" fill="#8b93a7"/>
+        <text x="180" y="224" text-anchor="middle" font-size="10" fill="#5b6478">camera at eye height</text>
+        <path d="M262 112 V190" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="154" font-size="10" fill="#5b6478">1.5–2 m</text>
+        <rect x="40" y="176" width="46" height="34" rx="4" fill="#fde68a" stroke="#f59e0b"/>
+        <text x="63" y="197" text-anchor="middle" font-size="9" fill="#92400e">window /</text>
+        <text x="63" y="207" text-anchor="middle" font-size="9" fill="#92400e">soft light</text>
+        <path d="M90 180 L162 112" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="#667085"/></marker></defs>
+      </svg>
+      <div class="tips-grid">
+        <div>
+          <h3 class="tips-do">Do</h3>
+          <ul class="tip-list do">
+            <li>Face the camera straight on, head level, looking into the lens.</li>
+            <li>Neutral expression: mouth closed, eyes open and clearly visible.</li>
+            <li>Even, soft light from the front. Face a window, or use two lamps either side of the camera.</li>
+            <li>A plain, light, uniform wall behind you, and stand 0.5–1 m away from it so your shadow does not fall on it.</li>
+            <li>Camera at eye height, 1.5–2 m away, then zoom in. Avoid wide-angle lenses.</li>
+            <li>Leave space around your head and shoulders, and do not crop the photo yourself.</li>
+            <li>Use the full-resolution original. Aim for a head at least about 900 px tall.</li>
+            <li>Hair off your face, eyebrows and eyes fully visible, and everyday clothes that contrast with the wall.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="tips-avoid">Avoid</h3>
+          <ul class="tip-list avoid">
+            <li>Flash straight on the face: glare, shiny skin and red-eye.</li>
+            <li>Light from one side or from behind, for example a window behind you.</li>
+            <li>Shadows on the face, or the shadow of your head on the wall.</li>
+            <li>Patterned, dark or textured backgrounds, and walls close to your skin tone.</li>
+            <li>A tilted head, chin up or down, or looking away.</li>
+            <li>Smiling, frowning or an open mouth.</li>
+            <li>Selfie mode at arm's length, beauty filters or any retouching.</li>
+            <li>Glasses with glare or reflections, hats or head coverings (unless worn for religious or medical reasons), and old photos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card content" id="faq">
+      <h2>Frequently asked questions</h2>
+        <div class="faq-item">
+          <h3>Is this passport photo maker really free and private?</h3>
+          <p>Yes. It is free, needs no account and runs entirely in your browser. Your photo is never uploaded. Only the app files and the AI models are downloaded, once, and then cached.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What size is a Australia passport photo?</h3>
+          <p>The photo is 35 × 45 mm, and the head from chin to top of head must be 32–36 mm.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What background colour does a Australia passport photo need?</h3>
+          <p>This tool uses a plain light-coloured background (#F4F4F4). Check the official guidance above for the exact wording.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I use a photo from my phone or a DSLR?</h3>
+          <p>Yes. Use the full-resolution original, face the camera in even light and leave room around your head and shoulders. The tool does the cropping for you.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will my photo be accepted?</h3>
+          <p>The tool checks size, head height, margins, eye line, tilt, eyes, mouth, colour and background, but it cannot guarantee acceptance. Glare, shadows and expression are best judged by eye, and the rules of your passport office always prevail.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does it work on a phone?</h3>
+          <p>Yes, in a modern phone browser. Very large photos are scaled down automatically. HEIC photos may need to be saved as JPEG first.</p>
+        </div>
+    </section>
+
+    <section class="card content" id="countries">
+      <h2>Passport photo requirements by country</h2>
+      <p>Pick your country for its exact size, head height and background, in your local language where available.</p>
+      <ul class="country-links">
+          <li><a href="../" hreflang="en">🇪🇺 Passport photo: EU / Schengen</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../poland/" hreflang="pl-PL" lang="pl">🇵🇱 Passport photo: Poland</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-kingdom/" hreflang="en-GB">🇬🇧 Passport photo: United Kingdom</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-states/" hreflang="en-US">🇺🇸 Passport photo: United States</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../canada/" hreflang="en-CA">🇨🇦 Passport photo: Canada</a> <span class="cl-size">50×70 mm</span></li>
+          <li><a href="../australia/" hreflang="en-AU" aria-current="page">🇦🇺 Passport photo: Australia</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../germany/" hreflang="de-DE" lang="de">🇩🇪 Passport photo: Germany</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../france/" hreflang="fr-FR" lang="fr">🇫🇷 Passport photo: France</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../japan/" hreflang="ja-JP" lang="ja">🇯🇵 Passport photo: Japan</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../china/" hreflang="zh-CN" lang="zh-CN">🇨🇳 Passport photo: China</a> <span class="cl-size">33×48 mm</span></li>
+          <li><a href="../india/" hreflang="en-IN">🇮🇳 Passport photo: India</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../netherlands/" hreflang="nl-NL" lang="nl">🇳🇱 Passport photo: Netherlands</a> <span class="cl-size">35×45 mm</span></li>
+      </ul>
+    </section>
+
+    <p class="disclaimer">This is an independent tool, not affiliated with any government. Requirements change, so confirm with your passport office before printing.</p>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Free passport photo tool</strong> — runs 100% in your browser, no server, no uploads, no account required.
+        Face detection: <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
+        Background removal: <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
+        Output at 600 DPI, max 2.5 MB · based on ICAO Doc 9303 biometric guidance ·
+        <a href="https://github.com/mohsenie/EU-ICAO_Biometric_Passport_Photo_Validator/tree/source" rel="noopener">Source code (AGPL-3.0)</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="application/json" id="i18n-data">{"ui.h1Root":"Free Passport Photo Maker","ui.h1Country":"Free {country} Passport Photo Maker","ui.subtitle":"Biometric photos for 12 countries · 100% free · nothing uploaded","ui.intro":"Generate a compliant biometric passport photo in seconds, completely free! No account and no upload needed. The tool detects your face, removes the background, crops to the exact biometric frame and checks every requirement. Everything runs locally in your browser.","ui.privacy":"Your photo is never sent to any server.","ui.noscript":"This tool needs JavaScript to run in your browser.","ui.btnTips":"📷 How to take a good photo","ui.btnCountries":"🌍 Supported countries \u0026 sizes","ui.countryLabel":"Photo spec (country)","ui.countryAria":"Choose the country's photo specification","ui.groupPopular":"Popular","ui.groupMore":"More countries","ui.dzTitle":"Drop a photo here","ui.dzHint":"or {browse} — JPEG / PNG, a clear frontal face works best","ui.dzBrowse":"click to browse","ui.dzNote":"A DSLR portrait with a plain background gives the best result. Files are never uploaded anywhere.","ui.chipIdle":"Ready · models load when you add a photo","ui.chipLoadingFace":"Loading face model…","ui.chipFaceReady":"Face model ready · loading background remover…","ui.chipLoadingBg":"Loading background remover… {pct}%","ui.chipAllReady":"All models ready · photo stays on your device","ui.chipNoBg":"Ready · background removal unavailable (hair top estimated)","ui.chipFaceFail":"Face model failed to load — check your connection and reload","ui.loadTitle":"Loading AI models…","ui.loadStart":"Starting…","ui.loadFace":"Loading face model…","ui.loadFaceReady":"Face model ready. Loading background remover…","ui.loadBg":"Downloading background remover… {pct}%","ui.loadNote":"The first visit downloads about 50 MB. After that the models are cached and the tool works offline. Your photos never leave this device.","ui.loadSkip":"Continue without background removal","ui.loadReload":"Reload page","ui.loadFaceErrTitle":"Could not load the face model","ui.loadFaceErr":"Check your internet connection and reload the page. Nothing can be processed without it.","ui.envNote":"Background removal is not available in this browser right now, so the hair top is estimated from your face. The photo is still cropped and validated, but please check the background yourself.","ui.processing":"Processing","ui.step1":"Detecting face","ui.step2":"Removing background","ui.step3":"Cropping and framing","ui.step4":"Validating","ui.original":"Original","ui.originalAlt":"Original uploaded photo","ui.resultTitle":"Passport photo","ui.btnDownload":"Download photo","ui.btnSheet":"Print sheet","ui.btnShowMeas":"Show measurements","ui.btnHideMeas":"Hide measurements","ui.btnNewPhoto":"✕ Clear \u0026 add new photo","ui.reportTitle":"Validation report","ui.reportSub":"Every requirement of the selected country's passport photo spec, measured on the generated image. Head height is measured from the top of the hair; some authorities measure to the crown of the head, so if you have a lot of hair, check the result against your country's rules.","ui.originalMeta":"Source: {w} × {h} px · {mb} MB · {type}","ui.scaledNote":" · scaled to {w} × {h} px for processing","ui.resultSummarySize":" · {w} × {h} mm","ui.sizeTag":"{pw} × {ph} px · {w} × {h} mm","ui.resultMeta":"{pw} × {ph} px · {mb} MB JPEG (q{q}) · head height {mm} mm · hair top from {src}","ui.hairSrcMask":"AI mask","ui.hairSrcEstimate":"estimate","ui.verdictPass":"✓ All checks passed — the photo meets the {country} passport photo spec.","ui.verdictFail":"✗ {n} check(s) failed — see the list above.","ui.infoDims":"{w} × {h} mm · head {head}","ui.headMm":"{min}–{max} mm","ui.headPct":"{min}–{max}% of height","ui.bgLabel":"bg {hex}","ui.srcChecked":"✓ Checked against {link} ({date})","ui.srcUnverified":"⚠ Head size not verified — check the {link}.","ui.srcOfficial":"official requirements","ui.srcNone":"⚠ Not yet checked against an official source — confirm with your passport office.","ui.srcGeneric":"ℹ Generic ICAO-style profile, not an official EU rule — if your country is listed, choose it instead.","ui.errNotImage":"That file is not an image. Please drop a JPEG or PNG photo.","ui.errUnexpected":"Unexpected error while processing the photo.","ui.errHeic":"This browser cannot open HEIC/HEIF photos (the iPhone default). Save or share the photo as JPEG (iPhone: Settings → Camera → Formats → Most Compatible), or open this page in Safari.","ui.errUnreadable":"This image could not be read. Please try a JPEG or PNG photo.","ui.errPrepare":"Could not prepare the photo","ui.errSheet":"Could not build the print sheet: {msg}","ui.errNoFace":"No face detected. Use a clear, frontal photo of one person, with the whole head inside the frame.","ui.errFaceModel":"The face detection model could not be loaded. Check your internet connection and reload the page.","ui.footerLead":"Free passport photo tool","ui.footerRest":"runs 100% in your browser, no server, no uploads, no account required.","ui.footerFace":"Face detection:","ui.footerBg":"Background removal:","ui.footerOut":"Output at 600 DPI, max 2.5 MB · based on ICAO Doc 9303 biometric guidance","ui.footerSource":"Source code (AGPL-3.0)","v.outputSize":"Output size {w}×{h} mm ({pw}×{ph} px)","v.outputSizeD":"{pw}×{ph} px at {dpi} DPI","v.fileSize":"File size ≤ {max} MB","v.fileSizeD":"{mb} MB","v.bg":"Background {hex}","v.bgD":"strip mean RGB ({r},{g},{b}) — need within {tol} of {ref}","v.bgThin":"strip too thin — verify visually","v.head":"Head height {min}–{max} mm","v.headD":"{mm} mm (spec {min}–{max} mm)","v.margin":"Top margin ≥ {mm} mm above hair","v.marginD":"{v} mm (min {mm} mm)","v.eye":"Eye level {min}–{max}% from top","v.eyeD":"{v}% from top (spec {min}–{max}%)","v.tilt":"Head tilt ≤ {deg}°","v.tiltD":"{v}° (max {deg}°)","v.eyes":"Eyes open","v.eyesD":"blink L {l} / R {r} (threshold \u003c {th})","v.mouth":"Mouth closed","v.mouthD":"jawOpen {v} (threshold \u003c {th})","v.colour":"Colour image","v.colourD":"R−G std {v} (need \u003e {th})","v.unavailable":"unavailable — verify visually","a.hair":"hair top — {mm} mm headroom","a.eye":"eye line — {pct}%","a.chin":"chin — {pct}%","a.minHeadroom":"min headroom {mm} mm","a.scale":"mm scale","bg.white":"white","bg.light-grey":"light grey","bg.any-light":"plain light-coloured","c.EU.name":"EU / Schengen","c.PL.name":"Poland","c.GB.name":"United Kingdom","c.US.name":"United States","c.CA.name":"Canada","c.AU.name":"Australia","c.DE.name":"Germany","c.FR.name":"France","c.JP.name":"Japan","c.CN.name":"China","c.IN.name":"India","c.NL.name":"Netherlands","c.EU.note":"Common 35 × 45 mm layout based on ICAO Doc 9303.","c.PL.note":"White or light uniform background (white preferred), head 31–36 mm, eyes 20–30 mm from the bottom edge.","c.GB.note":"Plain light-coloured background, no shadows; head 29–34 mm from crown to chin.","c.US.note":"2 × 2 inch photo; head 1 to 1⅜ inch (50–69% of the height), eyes 56–69% of the height from the bottom.","c.CA.note":"50 × 70 mm photo; face 31–36 mm from chin to crown on a plain white or light background.","c.AU.note":"Plain light background, head 32–36 mm from the top of the head to the chin, shoulders visible.","c.DE.note":"Biometric photo: face 32–36 mm, plain light background.","c.FR.note":"Plain, uniform, light background; face 32–36 mm from chin to crown, hair excluded.","c.JP.note":"White background, no shadows, natural expression; head about 32–36 mm.","c.CN.note":"33 × 48 mm photo; head 28–33 mm, white background.","c.IN.note":"2 × 2 inch photo in colour, white background.","c.NL.note":"Light grey, light blue or white background; face 26–30 mm from chin to crown."}</script>
+  <script type="module" src="../js/app.min.js"></script>
+</body>
+</html>

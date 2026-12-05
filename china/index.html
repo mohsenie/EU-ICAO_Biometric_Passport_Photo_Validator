@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<!--
+  Page TEMPLATE. tools/build-pages.mjs turns it into one static page per country
+  and language (dist/index.html, dist/poland/index.html, ...). Placeholders are
+  written with double curly braces: a plain name for a value, "t:" plus a key for
+  translated text, and "html:" plus a name for raw HTML built by the generator.
+-->
+<html lang="zh-CN" data-country="CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国护照照片制作｜33×48 mm，免费在线</title>
+  <meta name="description" content="在线制作中国护照照片：33×48 mm，头部28–33 毫米，背景白色。免费、逐项检查规则，照片不会离开您的设备。" />
+  <link rel="canonical" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <meta name="robots" content="index, follow" />
+  <link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/" />
+  <link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/" />
+  <link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/" />
+  <link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/" />
+  <link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/" />
+  <link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/" />
+  <link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/" />
+  <link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="中国护照照片制作｜33×48 mm，免费在线" />
+  <meta property="og:description" content="在线制作中国护照照片：33×48 mm，头部28–33 毫米，背景白色。免费、逐项检查规则，照片不会离开您的设备。" />
+  <meta property="og:url" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <meta property="og:site_name" content="护照照片工作室" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="免费护照照片制作：12个国家的生物识别照片，35×45毫米照片框，标有头部高度和眼线测量" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="中国护照照片制作｜33×48 mm，免费在线" />
+  <meta name="twitter:description" content="在线制作中国护照照片：33×48 mm，头部28–33 毫米，背景白色。免费、逐项检查规则，照片不会离开您的设备。" />
+  <meta name="twitter:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"护照照片工作室","url":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/","description":"免费的在线护照照片制作与检查工具，支持12个国家的生物识别规格。人脸检测和背景移除都在浏览器中运行，不会上传任何内容。","inLanguage":"zh-CN","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"},{"@type":"ListItem","position":2,"name":"中国","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/"}]}]</script>
+
+  <!-- Cross-origin isolation on GitHub Pages: a tiny service worker adds the COOP/COEP
+       headers Pages cannot send, enabling multithreaded WebAssembly for background
+       removal. Reloads at most once; add ?nosw to the URL to switch it off. -->
+  <script>
+  (function () {
+    var sw = navigator.serviceWorker;
+    if (!sw || !window.isSecureContext) return;
+    if (/[?&]nosw\b/.test(location.search)) {
+      sw.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+      return;
+    }
+    if (self.crossOriginIsolated) return;           // already isolated (e.g. real headers)
+    function reloadOnce() {
+      var last = Number(sessionStorage.getItem('coiReload') || 0);
+      if (Date.now() - last < 5000) return;          // never loop
+      sessionStorage.setItem('coiReload', String(Date.now()));
+      location.reload();
+    }
+    sw.addEventListener('controllerchange', reloadOnce);   // first visit: worker took over
+    sw.register('../coi-sw.js').then(function (reg) {
+      if (reg.active && !sw.controller) reloadOnce();       // e.g. after a hard refresh
+    }).catch(function () { /* unsupported or blocked: the app falls back gracefully */ });
+  })();
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/style.min.css" />
+
+  <!-- Import map: the IMGly background remover dynamically imports the bare
+       specifier "onnxruntime-web"; resolve it to the self-contained CDN ESM
+       bundles (wasm inlined, so no extra file fetches). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
+      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="2" width="18" height="20" rx="2" />
+          <circle cx="12" cy="9" r="3.4" />
+          <path d="M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6" />
+        </svg>
+        <div>
+          <h1>免费制作中国护照照片</h1>
+          <p>12个国家的生物识别照片 · 完全免费 · 不上传任何内容</p>
+        </div>
+      </div>
+      <div id="modelStatus" class="status-chip idle" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="modelStatusText">就绪 · 添加照片后才会加载模型</span>
+      </div>
+    </header>
+
+    <!-- Intro (visible, crawlable) + jump links -->
+    <div class="seo-intro">
+      <p>几秒钟即可生成符合规范的生物识别护照照片，完全免费！无需账号，也无需上传。工具会检测您的人脸、移除背景、裁剪到精确的规范画面，并检查每一项要求。一切都在您的浏览器本地运行。 <strong class="privacy-note">您的照片绝不会发送到任何服务器。</strong></p>
+      <div class="info-links">
+        <a class="btn" href="#tips">📷 如何拍出好照片</a>
+        <a class="btn ghost" href="#countries">🌍 支持的国家和尺寸</a>
+      </div>
+    </div>
+    <noscript><p class="env-note">此工具需要在浏览器中启用 JavaScript。</p></noscript>
+
+    <!-- ================= Upload ================= -->
+    <section id="uploadSection" class="card upload-card">
+      <!-- Blocks the tool (not the page) while the AI models download -->
+      <div id="loadingOverlay" class="loading-overlay hidden" role="status" aria-live="polite">
+        <div class="loading-box">
+          <div id="loadingSpinner" class="big-spinner" aria-hidden="true"></div>
+          <p id="loadingTitle" class="loading-title">正在加载 AI 模型…</p>
+          <p id="loadingDetail" class="loading-detail">正在启动…</p>
+          <div class="progress-track"><div id="loadingBar" class="progress-fill"></div></div>
+          <p class="loading-note">首次访问会下载约 50 MB。之后模型会被缓存，工具可离线使用。您的照片不会离开此设备。</p>
+          <div class="loading-actions">
+            <button id="loadingSkip" class="btn hidden" type="button">不使用背景移除，继续</button>
+            <button id="loadingReload" class="btn primary hidden" type="button">重新加载页面</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Country picker -->
+      <div class="country-block">
+        <label class="country-label" for="countrySelect">照片规格（国家）</label>
+        <select id="countrySelect" class="country-select"></select>
+        <div id="countryInfo" class="country-info"></div>
+      </div>
+
+      <div id="dropZone" class="dropzone" tabindex="0" role="button">
+        <svg class="dz-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16V4m0 0l-4 4m4-4l4 4" />
+          <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+        </svg>
+        <p class="dz-title">将照片拖放到此处</p>
+        <p class="dz-hint">或<span class="link">点击选择文件</span> — JPEG / PNG，清晰的正面人脸效果最佳</p>
+        <p class="dz-note">在纯色背景前用相机拍摄的人像效果最好。文件不会上传到任何地方。</p>
+        <input type="file" id="fileInput" accept="image/*" hidden />
+      </div>
+      <p id="envNote" class="env-note hidden" role="status"></p>
+    </section>
+
+    <!-- ================= Processing ================= -->
+    <section id="processingSection" class="card hidden">
+      <p class="section-label">处理中</p>
+      <ol class="steps" id="stepsList">
+        <li class="step" data-step="1">
+          <span class="step-icon"><span class="step-num">1</span></span>
+          <span class="step-label">检测人脸</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="2">
+          <span class="step-icon"><span class="step-num">2</span></span>
+          <span class="step-label">移除背景</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="3">
+          <span class="step-icon"><span class="step-num">3</span></span>
+          <span class="step-label">裁剪与构图</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="4">
+          <span class="step-icon"><span class="step-num">4</span></span>
+          <span class="step-label">检查</span>
+          <span class="step-state"></span>
+        </li>
+      </ol>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+    </section>
+
+    <!-- ================= Results ================= -->
+    <section id="resultSection" class="hidden">
+      <div class="result-toolbar">
+        <p id="resultSummary" class="result-summary"></p>
+        <button id="newPhotoBtn" class="btn" type="button">✕ 清除并添加新照片</button>
+      </div>
+      <div class="result-grid">
+        <div class="card image-card">
+          <p class="section-label">原图</p>
+          <div class="image-frame orig">
+            <img id="originalPreview" alt="已上传的原始照片" />
+          </div>
+          <p id="originalMeta" class="image-meta"></p>
+        </div>
+        <div class="card image-card">
+          <p class="section-label">护照照片 <span id="sizeTag" class="tag">—</span></p>
+          <div class="image-frame result">
+            <canvas id="resultCanvas" width="827" height="1063"></canvas>
+          </div>
+          <p id="resultMeta" class="image-meta"></p>
+          <div class="button-row">
+            <button id="downloadBtn" class="btn primary" type="button" disabled>下载照片</button>
+            <button id="sheetBtn" class="btn" type="button" disabled>打印版</button>
+            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>显示测量线</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Validation report -->
+      <div class="card report-card">
+        <p class="section-label">检查报告</p>
+        <p class="report-sub">所选国家照片规格的每一项要求，均在生成的图像上测量。头部高度从头发顶部算起；部分机构按头顶（颅顶）测量，因此头发较多时，请对照所在国家的规定核对结果。</p>
+        <ul id="checksList" class="checks"></ul>
+        <p id="verdict" class="verdict"></p>
+      </div>
+    </section>
+
+    <!-- ================= Visible content (requirements, how it works, tips, FAQ, other countries) ================= -->
+    <section class="card content" id="requirements">
+      <h2>中国护照照片要求</h2>
+      <table class="req-table">
+        <tbody>
+          <tr><th scope="row">照片尺寸</th><td>33 × 48 mm</td></tr>
+          <tr><th scope="row">头部高度（下巴到头顶）</th><td>28–33 毫米</td></tr>
+          <tr><th scope="row">本工具使用的背景</th><td>白色 (#FFFFFF)</td></tr>
+          <tr><th scope="row">本工具的输出</th><td>780 × 1134 px，600 DPI，2.5 MB 以内的 JPEG</td></tr>
+          <tr><th scope="row">官方来源</th><td><a href="https://au.china-embassy.gov.cn/eng/lsfw_12/vc/201611/t20161123_1002346.htm" rel="noopener">Chinese embassy photo guidance (visa applicants)</a>（2026-12-05 核实）</td></tr>
+        </tbody>
+      </table>
+      <h3>官方指引怎么说</h3>
+      <ul class="facts">
+        <li>照片尺寸为 33 × 48 毫米。</li>
+        <li>头部高度（下巴到头顶）28–33 毫米，头部宽度 15–22 毫米。</li>
+        <li>白色或近白色背景，彩色照片，正面免冠，6 个月内拍摄。</li>
+      </ul>
+    </section>
+
+    <section class="card content" id="how">
+      <h2>使用方法</h2>
+      <ol class="how-list">
+        <li>选择您的国家，并添加用手机或相机拍摄的照片。</li>
+        <li>工具会找到您的人脸，以及下巴和眼睛的准确位置。</li>
+        <li>移除背景，并替换为您所在国家要求的颜色。</li>
+        <li>按官方画面裁剪，并检查头部大小、边距、眼线、倾斜、眼睛和嘴巴。然后您可以下载照片或打印版。</li>
+      </ol>
+    </section>
+
+    <section class="card content" id="tips">
+      <h2>如何拍出好的护照照片</h2>
+      <p>好的原始照片会让一切更容易。手机或单反都可以；关键是光线、距离和一面纯色的墙。</p>
+      <svg class="setup-diagram" viewBox="0 0 360 230" role="img" aria-label="俯视布置图：身后是一面纯色墙，您站在距墙 0.5 到 1 米处，相机在 1.5 到 2 米外并与眼睛同高，相机旁有柔和的窗光">
+        <rect x="20" y="10" width="320" height="14" rx="3" fill="#dde5f5"/>
+        <text x="180" y="21" text-anchor="middle" font-size="10" fill="#5b6478">纯色浅色墙</text>
+        <circle cx="180" cy="95" r="16" fill="#1d4ed8"/>
+        <text x="180" y="99" text-anchor="middle" font-size="10" fill="#fff">您</text>
+        <path d="M262 24 V80" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="56" font-size="10" fill="#5b6478">0.5–1 米</text>
+        <rect x="165" y="190" width="30" height="20" rx="4" fill="#14213d"/>
+        <circle cx="180" cy="200" r="5" fill="#8b93a7"/>
+        <text x="180" y="224" text-anchor="middle" font-size="10" fill="#5b6478">与眼睛同高的相机</text>
+        <path d="M262 112 V190" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="154" font-size="10" fill="#5b6478">1.5–2 米</text>
+        <rect x="40" y="176" width="46" height="34" rx="4" fill="#fde68a" stroke="#f59e0b"/>
+        <text x="63" y="197" text-anchor="middle" font-size="9" fill="#92400e">窗户 /</text>
+        <text x="63" y="207" text-anchor="middle" font-size="9" fill="#92400e">柔和光线</text>
+        <path d="M90 180 L162 112" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="#667085"/></marker></defs>
+      </svg>
+      <div class="tips-grid">
+        <div>
+          <h3 class="tips-do">建议</h3>
+          <ul class="tip-list do">
+            <li>正对镜头，头部端正，直视镜头。</li>
+            <li>表情自然平静：闭口，睁大眼睛并清晰可见。</li>
+            <li>来自正面的均匀柔和光线。面朝窗户，或在相机两侧各放一盏灯。</li>
+            <li>身后是纯色、浅色的墙，并与墙保持 0.5–1 米距离，避免影子落在墙上。</li>
+            <li>相机与眼睛同高，距离 1.5–2 米，然后放大。避免使用广角镜头。</li>
+            <li>在头部和肩膀周围留出空间，不要自己裁剪照片。</li>
+            <li>使用原始高分辨率照片。头部高度建议至少约 900 px。</li>
+            <li>头发不要遮挡面部，眉毛和眼睛完全可见，穿与墙面反差明显的日常服装。</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="tips-avoid">避免</h3>
+          <ul class="tip-list avoid">
+            <li>闪光灯直射面部：会产生反光、皮肤油亮和红眼。</li>
+            <li>来自单侧或背后的光线，例如身后有窗户。</li>
+            <li>面部阴影，或头部在墙上的影子。</li>
+            <li>有图案、深色或有纹理的背景，以及与肤色接近的墙面。</li>
+            <li>头部倾斜、抬头或低头、视线偏移。</li>
+            <li>微笑、皱眉或张嘴。</li>
+            <li>伸直手臂自拍、美颜滤镜以及任何修图。</li>
+            <li>有反光的眼镜、帽子或头部遮盖物（宗教或医疗原因除外），以及过期的旧照片。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card content" id="faq">
+      <h2>常见问题</h2>
+        <div class="faq-item">
+          <h3>这个护照照片制作工具真的免费且保护隐私吗？</h3>
+          <p>是的。它免费、无需账号，并完全在您的浏览器中运行。您的照片不会被上传。只会一次性下载应用文件和 AI 模型，之后会被缓存。</p>
+        </div>
+        <div class="faq-item">
+          <h3>中国护照照片是什么尺寸？</h3>
+          <p>照片尺寸为 33 × 48 mm，从下巴到头顶的头部高度必须为 28–33 毫米。</p>
+        </div>
+        <div class="faq-item">
+          <h3>中国护照照片需要什么背景颜色？</h3>
+          <p>本工具使用白色背景（#FFFFFF）。准确的措辞请查看上方的官方指引。</p>
+        </div>
+        <div class="faq-item">
+          <h3>可以使用手机或单反拍的照片吗？</h3>
+          <p>可以。请使用原始高分辨率照片，在均匀光线下面向镜头，并在头部和肩膀周围留出空间。裁剪由工具完成。</p>
+        </div>
+        <div class="faq-item">
+          <h3>我的照片会被接受吗？</h3>
+          <p>工具会检查尺寸、头部高度、边距、眼线、倾斜、眼睛、嘴巴、颜色和背景，但无法保证一定被接受。反光、阴影和表情最好目测判断，并且始终以护照办理机构的规定为准。</p>
+        </div>
+        <div class="faq-item">
+          <h3>手机上能用吗？</h3>
+          <p>可以，使用较新的手机浏览器即可。很大的照片会自动缩小。HEIC 照片可能需要先另存为 JPEG。</p>
+        </div>
+    </section>
+
+    <section class="card content" id="countries">
+      <h2>各国护照照片要求</h2>
+      <p>选择您的国家，查看准确的尺寸、头部高度和背景；有对应语言时将使用当地语言显示。</p>
+      <ul class="country-links">
+          <li><a href="../" hreflang="en" lang="en">🇪🇺 欧盟／申根护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../poland/" hreflang="pl-PL" lang="pl">🇵🇱 波兰护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-kingdom/" hreflang="en-GB" lang="en-GB">🇬🇧 英国护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-states/" hreflang="en-US" lang="en-US">🇺🇸 美国护照照片</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../canada/" hreflang="en-CA" lang="en-CA">🇨🇦 加拿大护照照片</a> <span class="cl-size">50×70 mm</span></li>
+          <li><a href="../australia/" hreflang="en-AU" lang="en-AU">🇦🇺 澳大利亚护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../germany/" hreflang="de-DE" lang="de">🇩🇪 德国护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../france/" hreflang="fr-FR" lang="fr">🇫🇷 法国护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../japan/" hreflang="ja-JP" lang="ja">🇯🇵 日本护照照片</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../china/" hreflang="zh-CN" aria-current="page">🇨🇳 中国护照照片</a> <span class="cl-size">33×48 mm</span></li>
+          <li><a href="../india/" hreflang="en-IN" lang="en-IN">🇮🇳 印度护照照片</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../netherlands/" hreflang="nl-NL" lang="nl">🇳🇱 荷兰护照照片</a> <span class="cl-size">35×45 mm</span></li>
+      </ul>
+    </section>
+
+    <p class="disclaimer">这是一款独立工具，与任何政府无关。要求可能变化，打印前请向护照办理机构确认。</p>
+
+    <footer class="site-footer">
+      <p>
+        <strong>免费护照照片工具</strong> — 完全在您的浏览器中运行，无服务器、无上传、无需账号。
+        人脸检测： <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
+        背景移除： <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
+        输出 600 DPI，最大 2.5 MB · 依据 ICAO Doc 9303 生物识别指南 ·
+        <a href="https://github.com/mohsenie/EU-ICAO_Biometric_Passport_Photo_Validator/tree/source" rel="noopener">源代码（AGPL-3.0）</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="application/json" id="i18n-data">{"ui.h1Root":"免费护照照片制作","ui.h1Country":"免费制作{country}护照照片","ui.subtitle":"12个国家的生物识别照片 · 完全免费 · 不上传任何内容","ui.intro":"几秒钟即可生成符合规范的生物识别护照照片，完全免费！无需账号，也无需上传。工具会检测您的人脸、移除背景、裁剪到精确的规范画面，并检查每一项要求。一切都在您的浏览器本地运行。","ui.privacy":"您的照片绝不会发送到任何服务器。","ui.noscript":"此工具需要在浏览器中启用 JavaScript。","ui.btnTips":"📷 如何拍出好照片","ui.btnCountries":"🌍 支持的国家和尺寸","ui.countryLabel":"照片规格（国家）","ui.countryAria":"选择国家的照片规格","ui.groupPopular":"常用","ui.groupMore":"更多国家","ui.dzTitle":"将照片拖放到此处","ui.dzHint":"或{browse} — JPEG / PNG，清晰的正面人脸效果最佳","ui.dzBrowse":"点击选择文件","ui.dzNote":"在纯色背景前用相机拍摄的人像效果最好。文件不会上传到任何地方。","ui.chipIdle":"就绪 · 添加照片后才会加载模型","ui.chipLoadingFace":"正在加载人脸模型…","ui.chipFaceReady":"人脸模型已就绪 · 正在加载背景移除…","ui.chipLoadingBg":"正在加载背景移除… {pct}%","ui.chipAllReady":"所有模型已就绪 · 照片保留在您的设备上","ui.chipNoBg":"就绪 · 背景移除不可用（头顶位置为估算）","ui.chipFaceFail":"人脸模型加载失败 — 请检查网络连接并重新加载","ui.loadTitle":"正在加载 AI 模型…","ui.loadStart":"正在启动…","ui.loadFace":"正在加载人脸模型…","ui.loadFaceReady":"人脸模型已就绪。正在加载背景移除…","ui.loadBg":"正在下载背景移除… {pct}%","ui.loadNote":"首次访问会下载约 50 MB。之后模型会被缓存，工具可离线使用。您的照片不会离开此设备。","ui.loadSkip":"不使用背景移除，继续","ui.loadReload":"重新加载页面","ui.loadFaceErrTitle":"无法加载人脸模型","ui.loadFaceErr":"请检查网络连接并重新加载页面。没有该模型无法处理照片。","ui.envNote":"此浏览器目前无法使用背景移除，因此头顶位置根据人脸估算。照片仍会被裁剪和检查，但请自行确认背景。","ui.processing":"处理中","ui.step1":"检测人脸","ui.step2":"移除背景","ui.step3":"裁剪与构图","ui.step4":"检查","ui.original":"原图","ui.originalAlt":"已上传的原始照片","ui.resultTitle":"护照照片","ui.btnDownload":"下载照片","ui.btnSheet":"打印版","ui.btnShowMeas":"显示测量线","ui.btnHideMeas":"隐藏测量线","ui.btnNewPhoto":"✕ 清除并添加新照片","ui.reportTitle":"检查报告","ui.reportSub":"所选国家照片规格的每一项要求，均在生成的图像上测量。头部高度从头发顶部算起；部分机构按头顶（颅顶）测量，因此头发较多时，请对照所在国家的规定核对结果。","ui.originalMeta":"来源：{w} × {h} px · {mb} MB · {type}","ui.scaledNote":" · 为便于处理已缩小到 {w} × {h} px","ui.resultSummarySize":" · {w} × {h} 毫米","ui.sizeTag":"{pw} × {ph} px · {w} × {h} 毫米","ui.resultMeta":"{pw} × {ph} px · {mb} MB JPEG (q{q}) · 头部高度 {mm} 毫米 · 头顶来源：{src}","ui.hairSrcMask":"AI 蒙版","ui.hairSrcEstimate":"估算","ui.verdictPass":"✓ 所有检查通过 — 照片符合{country}的护照照片规格。","ui.verdictFail":"✗ {n} 项检查未通过 — 请查看上方列表。","ui.infoDims":"{w} × {h} 毫米 · 头部 {head}","ui.headMm":"{min}–{max} 毫米","ui.headPct":"占高度的 {min}–{max}%","ui.bgLabel":"背景 {hex}","ui.srcChecked":"✓ 已对照{link}核实（{date}）","ui.srcUnverified":"⚠ 头部尺寸未核实 — 请查看{link}。","ui.srcOfficial":"官方要求","ui.srcNone":"⚠ 尚未对照官方来源核实 — 请向护照办理机构确认。","ui.srcGeneric":"ℹ 这是 ICAO 风格的通用规格，并非欧盟官方规则 — 如果列表中有您的国家，请选择该国家。","ui.errNotImage":"该文件不是图片。请拖放 JPEG 或 PNG 照片。","ui.errUnexpected":"处理照片时出现意外错误。","ui.errHeic":"此浏览器无法打开 HEIC/HEIF 照片（iPhone 默认格式）。请将照片另存或分享为 JPEG（iPhone：设置 → 相机 → 格式 → 兼容性最佳），或在 Safari 中打开此页面。","ui.errUnreadable":"无法读取此图片。请尝试 JPEG 或 PNG 照片。","ui.errPrepare":"无法准备照片","ui.errSheet":"无法生成打印版：{msg}","ui.errNoFace":"未检测到人脸。请使用一张清晰的单人正面照片，并确保整个头部都在画面内。","ui.errFaceModel":"无法加载人脸检测模型。请检查网络连接并重新加载页面。","ui.footerLead":"免费护照照片工具","ui.footerRest":"完全在您的浏览器中运行，无服务器、无上传、无需账号。","ui.footerFace":"人脸检测：","ui.footerBg":"背景移除：","ui.footerOut":"输出 600 DPI，最大 2.5 MB · 依据 ICAO Doc 9303 生物识别指南","ui.footerSource":"源代码（AGPL-3.0）","v.outputSize":"输出尺寸 {w}×{h} 毫米（{pw}×{ph} px）","v.outputSizeD":"{pw}×{ph} px，{dpi} DPI","v.fileSize":"文件大小 ≤ {max} MB","v.fileSizeD":"{mb} MB","v.bg":"背景 {hex}","v.bgD":"条带平均 RGB（{r},{g},{b}） — 需与 {ref} 相差不超过 {tol}","v.bgThin":"条带过窄 — 请目测确认","v.head":"头部高度 {min}–{max} 毫米","v.headD":"{mm} 毫米（规格 {min}–{max} 毫米）","v.margin":"头发上方留白 ≥ {mm} 毫米","v.marginD":"{v} 毫米（最小 {mm} 毫米）","v.eye":"眼睛位置：距顶部 {min}–{max}%","v.eyeD":"距顶部 {v}%（规格 {min}–{max}%）","v.tilt":"头部倾斜 ≤ {deg}°","v.tiltD":"{v}°（最大 {deg}°）","v.eyes":"睁开双眼","v.eyesD":"眨眼 左 {l} / 右 {r}（阈值 \u003c {th}）","v.mouth":"闭口","v.mouthD":"下颌张开度 {v}（阈值 \u003c {th}）","v.colour":"彩色图像","v.colourD":"R−G 标准差 {v}（需 \u003e {th}）","v.unavailable":"不可用 — 请目测确认","a.hair":"头顶 — 留白 {mm} 毫米","a.eye":"眼线 — {pct}%","a.chin":"下巴 — {pct}%","a.minHeadroom":"最小留白 {mm} 毫米","a.scale":"毫米刻度","bg.white":"白色","bg.light-grey":"浅灰色","bg.any-light":"浅色纯色","c.EU.name":"欧盟／申根","c.PL.name":"波兰","c.GB.name":"英国","c.US.name":"美国","c.CA.name":"加拿大","c.AU.name":"澳大利亚","c.DE.name":"德国","c.FR.name":"法国","c.JP.name":"日本","c.CN.name":"中国","c.IN.name":"印度","c.NL.name":"荷兰","c.EU.note":"Common 35 × 45 mm layout based on ICAO Doc 9303.","c.PL.note":"White or light uniform background (white preferred), head 31–36 mm, eyes 20–30 mm from the bottom edge.","c.GB.note":"Plain light-coloured background, no shadows; head 29–34 mm from crown to chin.","c.US.note":"2 × 2 inch photo; head 1 to 1⅜ inch (50–69% of the height), eyes 56–69% of the height from the bottom.","c.CA.note":"50 × 70 mm photo; face 31–36 mm from chin to crown on a plain white or light background.","c.AU.note":"Plain light background, head 32–36 mm from the top of the head to the chin, shoulders visible.","c.DE.note":"Biometric photo: face 32–36 mm, plain light background.","c.FR.note":"Plain, uniform, light background; face 32–36 mm from chin to crown, hair excluded.","c.JP.note":"White background, no shadows, natural expression; head about 32–36 mm.","c.CN.note":"33 × 48 毫米照片；头部 28–33 毫米，白色背景。","c.IN.note":"2 × 2 inch photo in colour, white background.","c.NL.note":"Light grey, light blue or white background; face 26–30 mm from chin to crown."}</script>
+  <script type="module" src="../js/app.min.js"></script>
+</body>
+</html>

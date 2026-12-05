@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<!--
+  Page TEMPLATE. tools/build-pages.mjs turns it into one static page per country
+  and language (dist/index.html, dist/poland/index.html, ...). Placeholders are
+  written with double curly braces: a plain name for a value, "t:" plus a key for
+  translated text, and "html:" plus a name for raw HTML built by the generator.
+-->
+<html lang="ja" data-country="JP">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本のパスポート写真｜35×45 mm・無料・アップロード不要</title>
+  <meta name="description" content="日本のパスポート写真をオンラインで作成：35×45 mm、頭部 32〜36 mm、背景 白。無料で規定をチェックし、写真はお使いの端末から出ません。" />
+  <link rel="canonical" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <meta name="robots" content="index, follow" />
+  <link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/" />
+  <link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/" />
+  <link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/" />
+  <link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/" />
+  <link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/" />
+  <link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/" />
+  <link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/" />
+  <link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="日本のパスポート写真｜35×45 mm・無料・アップロード不要" />
+  <meta property="og:description" content="日本のパスポート写真をオンラインで作成：35×45 mm、頭部 32〜36 mm、背景 白。無料で規定をチェックし、写真はお使いの端末から出ません。" />
+  <meta property="og:url" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <meta property="og:site_name" content="パスポート写真スタジオ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="無料パスポート写真メーカー：12か国のバイオメトリック写真、頭部の高さと目の位置を示す35×45 mmの枠" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="日本のパスポート写真｜35×45 mm・無料・アップロード不要" />
+  <meta name="twitter:description" content="日本のパスポート写真をオンラインで作成：35×45 mm、頭部 32〜36 mm、背景 白。無料で規定をチェックし、写真はお使いの端末から出ません。" />
+  <meta name="twitter:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"パスポート写真スタジオ","url":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/","description":"12か国の生体認証規格に対応した無料のパスポート写真メーカー兼チェッカー。顔検出と背景除去はブラウザ内で実行され、何もアップロードされません。","inLanguage":"ja-JP","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"},{"@type":"ListItem","position":2,"name":"日本","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/"}]}]</script>
+
+  <!-- Cross-origin isolation on GitHub Pages: a tiny service worker adds the COOP/COEP
+       headers Pages cannot send, enabling multithreaded WebAssembly for background
+       removal. Reloads at most once; add ?nosw to the URL to switch it off. -->
+  <script>
+  (function () {
+    var sw = navigator.serviceWorker;
+    if (!sw || !window.isSecureContext) return;
+    if (/[?&]nosw\b/.test(location.search)) {
+      sw.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+      return;
+    }
+    if (self.crossOriginIsolated) return;           // already isolated (e.g. real headers)
+    function reloadOnce() {
+      var last = Number(sessionStorage.getItem('coiReload') || 0);
+      if (Date.now() - last < 5000) return;          // never loop
+      sessionStorage.setItem('coiReload', String(Date.now()));
+      location.reload();
+    }
+    sw.addEventListener('controllerchange', reloadOnce);   // first visit: worker took over
+    sw.register('../coi-sw.js').then(function (reg) {
+      if (reg.active && !sw.controller) reloadOnce();       // e.g. after a hard refresh
+    }).catch(function () { /* unsupported or blocked: the app falls back gracefully */ });
+  })();
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/style.min.css" />
+
+  <!-- Import map: the IMGly background remover dynamically imports the bare
+       specifier "onnxruntime-web"; resolve it to the self-contained CDN ESM
+       bundles (wasm inlined, so no extra file fetches). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
+      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="2" width="18" height="20" rx="2" />
+          <circle cx="12" cy="9" r="3.4" />
+          <path d="M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6" />
+        </svg>
+        <div>
+          <h1>日本のパスポート写真を無料で作成</h1>
+          <p>12か国のバイオメトリック写真 · 完全無料 · アップロードなし</p>
+        </div>
+      </div>
+      <div id="modelStatus" class="status-chip idle" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="modelStatusText">準備完了 · 写真を追加するとモデルを読み込みます</span>
+      </div>
+    </header>
+
+    <!-- Intro (visible, crawlable) + jump links -->
+    <div class="seo-intro">
+      <p>規格に合ったパスポート写真を数秒で、完全無料で作成できます。アカウントもアップロードも不要です。顔を検出し、背景を除去し、規定のフレームにトリミングして、すべての要件をチェックします。処理はすべてお使いのブラウザ内で行われます。 <strong class="privacy-note">写真がサーバーに送信されることはありません。</strong></p>
+      <div class="info-links">
+        <a class="btn" href="#tips">📷 上手な撮り方</a>
+        <a class="btn ghost" href="#countries">🌍 対応国とサイズ</a>
+      </div>
+    </div>
+    <noscript><p class="env-note">このツールを使うには、ブラウザでJavaScriptを有効にしてください。</p></noscript>
+
+    <!-- ================= Upload ================= -->
+    <section id="uploadSection" class="card upload-card">
+      <!-- Blocks the tool (not the page) while the AI models download -->
+      <div id="loadingOverlay" class="loading-overlay hidden" role="status" aria-live="polite">
+        <div class="loading-box">
+          <div id="loadingSpinner" class="big-spinner" aria-hidden="true"></div>
+          <p id="loadingTitle" class="loading-title">AIモデルを読み込み中…</p>
+          <p id="loadingDetail" class="loading-detail">開始中…</p>
+          <div class="progress-track"><div id="loadingBar" class="progress-fill"></div></div>
+          <p class="loading-note">初回は約50 MBをダウンロードします。以降はモデルがキャッシュされ、オフラインでも動作します。写真がこの端末から出ることはありません。</p>
+          <div class="loading-actions">
+            <button id="loadingSkip" class="btn hidden" type="button">背景除去なしで続行</button>
+            <button id="loadingReload" class="btn primary hidden" type="button">ページを再読み込み</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Country picker -->
+      <div class="country-block">
+        <label class="country-label" for="countrySelect">写真の規格（国）</label>
+        <select id="countrySelect" class="country-select"></select>
+        <div id="countryInfo" class="country-info"></div>
+      </div>
+
+      <div id="dropZone" class="dropzone" tabindex="0" role="button">
+        <svg class="dz-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16V4m0 0l-4 4m4-4l4 4" />
+          <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+        </svg>
+        <p class="dz-title">ここに写真をドロップ</p>
+        <p class="dz-hint">または<span class="link">クリックして選択</span> — JPEG / PNG、正面から撮った鮮明な顔写真が最適です</p>
+        <p class="dz-note">無地の背景で一眼レフ等で撮ったポートレートが最適です。ファイルはどこにもアップロードされません。</p>
+        <input type="file" id="fileInput" accept="image/*" hidden />
+      </div>
+      <p id="envNote" class="env-note hidden" role="status"></p>
+    </section>
+
+    <!-- ================= Processing ================= -->
+    <section id="processingSection" class="card hidden">
+      <p class="section-label">処理中</p>
+      <ol class="steps" id="stepsList">
+        <li class="step" data-step="1">
+          <span class="step-icon"><span class="step-num">1</span></span>
+          <span class="step-label">顔を検出</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="2">
+          <span class="step-icon"><span class="step-num">2</span></span>
+          <span class="step-label">背景を除去</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="3">
+          <span class="step-icon"><span class="step-num">3</span></span>
+          <span class="step-label">トリミングと配置</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="4">
+          <span class="step-icon"><span class="step-num">4</span></span>
+          <span class="step-label">チェック</span>
+          <span class="step-state"></span>
+        </li>
+      </ol>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+    </section>
+
+    <!-- ================= Results ================= -->
+    <section id="resultSection" class="hidden">
+      <div class="result-toolbar">
+        <p id="resultSummary" class="result-summary"></p>
+        <button id="newPhotoBtn" class="btn" type="button">✕ クリアして新しい写真を追加</button>
+      </div>
+      <div class="result-grid">
+        <div class="card image-card">
+          <p class="section-label">元の写真</p>
+          <div class="image-frame orig">
+            <img id="originalPreview" alt="アップロードした元の写真" />
+          </div>
+          <p id="originalMeta" class="image-meta"></p>
+        </div>
+        <div class="card image-card">
+          <p class="section-label">パスポート写真 <span id="sizeTag" class="tag">—</span></p>
+          <div class="image-frame result">
+            <canvas id="resultCanvas" width="827" height="1063"></canvas>
+          </div>
+          <p id="resultMeta" class="image-meta"></p>
+          <div class="button-row">
+            <button id="downloadBtn" class="btn primary" type="button" disabled>写真をダウンロード</button>
+            <button id="sheetBtn" class="btn" type="button" disabled>印刷用シート</button>
+            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>計測を表示</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Validation report -->
+      <div class="card report-card">
+        <p class="section-label">チェックレポート</p>
+        <p class="report-sub">選択した国の写真規格の各要件を、生成した画像で計測しています。頭部の高さは髪の先端から測っています。頭頂（頭蓋骨の上端）までを基準にする機関もあるため、髪の量が多い場合は、お住まいの国の規定と照らし合わせてください。</p>
+        <ul id="checksList" class="checks"></ul>
+        <p id="verdict" class="verdict"></p>
+      </div>
+    </section>
+
+    <!-- ================= Visible content (requirements, how it works, tips, FAQ, other countries) ================= -->
+    <section class="card content" id="requirements">
+      <h2>日本のパスポート写真の要件</h2>
+      <table class="req-table">
+        <tbody>
+          <tr><th scope="row">写真サイズ</th><td>35 × 45 mm</td></tr>
+          <tr><th scope="row">頭部の高さ（あごから頭頂まで）</th><td>32〜36 mm</td></tr>
+          <tr><th scope="row">このツールで使う背景</th><td>白 (#FFFFFF)</td></tr>
+          <tr><th scope="row">このツールの出力</th><td>827 × 1063 px、600 DPI、2.5 MB未満のJPEG</td></tr>
+          <tr><th scope="row">公式情報</th><td><a href="https://www.sf.us.emb-japan.go.jp/itpr_en/e_m03_01_02.html" rel="noopener">Embassy of Japan</a>（2026-12-05に確認）</td></tr>
+        </tbody>
+      </table>
+      <h3>公式ガイダンスの内容</h3>
+      <ul class="facts">
+        <li>写真サイズは35 × 45 mm（幅 × 高さ）です。</li>
+        <li>頭頂からあご先まで32〜36 mm。外務省は約34 mmを目安としています。</li>
+        <li>無帽で正面を向き、過去6か月以内に撮影した、無地の背景の写真であること。</li>
+      </ul>
+    </section>
+
+    <section class="card content" id="how">
+      <h2>ご利用の流れ</h2>
+      <ol class="how-list">
+        <li>国を選び、スマートフォンやカメラで撮った写真を追加します。</li>
+        <li>顔と、あご・目の正確な位置を検出します。</li>
+        <li>背景を除去し、国が求める色に置き換えます。</li>
+        <li>公式のフレームにトリミングし、頭部サイズ・余白・目の位置・傾き・目・口をチェックします。その後、写真または印刷用シートをダウンロードできます。</li>
+      </ol>
+    </section>
+
+    <section class="card content" id="tips">
+      <h2>上手なパスポート写真の撮り方</h2>
+      <p>元になる写真が良いほど、すべてが簡単になります。スマートフォンでも一眼レフでも構いません。大切なのは、光、距離、無地の壁です。</p>
+      <svg class="setup-diagram" viewBox="0 0 360 230" role="img" aria-label="真上から見た配置：背後に無地の壁、その0.5〜1 m手前に立ち、カメラは1.5〜2 m先で目の高さ、カメラの横にやわらかい窓の光">
+        <rect x="20" y="10" width="320" height="14" rx="3" fill="#dde5f5"/>
+        <text x="180" y="21" text-anchor="middle" font-size="10" fill="#5b6478">無地の明るい壁</text>
+        <circle cx="180" cy="95" r="16" fill="#1d4ed8"/>
+        <text x="180" y="99" text-anchor="middle" font-size="10" fill="#fff">あなた</text>
+        <path d="M262 24 V80" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="56" font-size="10" fill="#5b6478">0.5〜1 m</text>
+        <rect x="165" y="190" width="30" height="20" rx="4" fill="#14213d"/>
+        <circle cx="180" cy="200" r="5" fill="#8b93a7"/>
+        <text x="180" y="224" text-anchor="middle" font-size="10" fill="#5b6478">目の高さのカメラ</text>
+        <path d="M262 112 V190" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="154" font-size="10" fill="#5b6478">1.5〜2 m</text>
+        <rect x="40" y="176" width="46" height="34" rx="4" fill="#fde68a" stroke="#f59e0b"/>
+        <text x="63" y="197" text-anchor="middle" font-size="9" fill="#92400e">窓 /</text>
+        <text x="63" y="207" text-anchor="middle" font-size="9" fill="#92400e">やわらかい光</text>
+        <path d="M90 180 L162 112" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="#667085"/></marker></defs>
+      </svg>
+      <div class="tips-grid">
+        <div>
+          <h3 class="tips-do">おすすめ</h3>
+          <ul class="tip-list do">
+            <li>カメラをまっすぐ見て、頭を傾けないでください。</li>
+            <li>無表情で、口を閉じ、目をしっかり開けてはっきり見せてください。</li>
+            <li>正面からの均一でやわらかい光で。窓に向かうか、カメラの左右に2つのライトを置いてください。</li>
+            <li>背後に無地の明るい壁を置き、影が壁に落ちないよう0.5〜1 m離れて立ってください。</li>
+            <li>カメラは目の高さで、1.5〜2 m離れて撮影し、ズームしてください。広角レンズは避けてください。</li>
+            <li>頭と肩の周りに余白を残し、自分でトリミングしないでください。</li>
+            <li>元の高解像度の写真を使ってください。頭部の高さは約900 px以上が目安です。</li>
+            <li>髪を顔から払い、眉毛と目をはっきり見せ、壁と対比する普段着で撮影してください。</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="tips-avoid">避けること</h3>
+          <ul class="tip-list avoid">
+            <li>顔に直接フラッシュを当てること（反射、肌のてかり、赤目の原因）。</li>
+            <li>片側や後ろからの光（背後に窓があるなど）。</li>
+            <li>顔の影や、壁に落ちる頭の影。</li>
+            <li>柄のある、暗い、または凹凸のある背景や、肌に近い色の壁。</li>
+            <li>頭の傾き、あごの上げ下げ、視線をそらすこと。</li>
+            <li>笑顔、しかめ面、口を開けること。</li>
+            <li>腕を伸ばした自撮り、美肌フィルター、あらゆる修整。</li>
+            <li>反射のある眼鏡、帽子やかぶり物（宗教上・医療上の理由を除く）、古い写真。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card content" id="faq">
+      <h2>よくある質問</h2>
+        <div class="faq-item">
+          <h3>このパスポート写真メーカーは本当に無料でプライバシーも守られますか？</h3>
+          <p>はい。無料でアカウントも不要、すべてブラウザ内で動作します。写真がアップロードされることはありません。ダウンロードされるのはアプリのファイルとAIモデルだけで、一度だけ取得され、その後はキャッシュされます。</p>
+        </div>
+        <div class="faq-item">
+          <h3>日本のパスポート写真のサイズは？</h3>
+          <p>写真のサイズは35 × 45 mmで、あごから頭頂までの頭部は32〜36 mmである必要があります。</p>
+        </div>
+        <div class="faq-item">
+          <h3>日本のパスポート写真の背景色は？</h3>
+          <p>このツールでは背景を「白」（#FFFFFF）にします。正確な表現は上の公式ガイダンスでご確認ください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>スマートフォンや一眼レフの写真を使えますか？</h3>
+          <p>はい。元の高解像度の写真を使い、均一な光の中でカメラを見て、頭と肩の周りに余白を残してください。トリミングはツールが行います。</p>
+        </div>
+        <div class="faq-item">
+          <h3>写真は受理されますか？</h3>
+          <p>ツールはサイズ、頭部の高さ、余白、目の位置、傾き、目、口、色、背景をチェックしますが、受理を保証することはできません。反射、影、表情は目で判断するのが最適で、常にパスポート窓口の規定が優先されます。</p>
+        </div>
+        <div class="faq-item">
+          <h3>スマートフォンでも動きますか？</h3>
+          <p>はい、最新のスマートフォンのブラウザで動作します。非常に大きな写真は自動的に縮小されます。HEIC形式の写真は、先にJPEGで保存する必要がある場合があります。</p>
+        </div>
+    </section>
+
+    <section class="card content" id="countries">
+      <h2>国別のパスポート写真の要件</h2>
+      <p>国を選ぶと、正確なサイズ・頭部の高さ・背景を確認できます。可能な場合は現地の言語で表示されます。</p>
+      <ul class="country-links">
+          <li><a href="../" hreflang="en" lang="en">🇪🇺 EU／シェンゲンのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../poland/" hreflang="pl-PL" lang="pl">🇵🇱 ポーランドのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-kingdom/" hreflang="en-GB" lang="en-GB">🇬🇧 イギリスのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-states/" hreflang="en-US" lang="en-US">🇺🇸 アメリカのパスポート写真</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../canada/" hreflang="en-CA" lang="en-CA">🇨🇦 カナダのパスポート写真</a> <span class="cl-size">50×70 mm</span></li>
+          <li><a href="../australia/" hreflang="en-AU" lang="en-AU">🇦🇺 オーストラリアのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../germany/" hreflang="de-DE" lang="de">🇩🇪 ドイツのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../france/" hreflang="fr-FR" lang="fr">🇫🇷 フランスのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../japan/" hreflang="ja-JP" aria-current="page">🇯🇵 日本のパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../china/" hreflang="zh-CN" lang="zh-CN">🇨🇳 中国のパスポート写真</a> <span class="cl-size">33×48 mm</span></li>
+          <li><a href="../india/" hreflang="en-IN" lang="en-IN">🇮🇳 インドのパスポート写真</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../netherlands/" hreflang="nl-NL" lang="nl">🇳🇱 オランダのパスポート写真</a> <span class="cl-size">35×45 mm</span></li>
+      </ul>
+    </section>
+
+    <p class="disclaimer">これは独立したツールで、いかなる政府とも関係ありません。要件は変更されることがあるため、印刷前にパスポート窓口でご確認ください。</p>
+
+    <footer class="site-footer">
+      <p>
+        <strong>無料のパスポート写真ツール</strong> — すべてブラウザ内で動作し、サーバーなし、アップロードなし、アカウント不要です。
+        顔検出： <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
+        背景除去： <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
+        出力は600 DPI、最大2.5 MB · ICAO Doc 9303のバイオメトリック指針に基づく ·
+        <a href="https://github.com/mohsenie/EU-ICAO_Biometric_Passport_Photo_Validator/tree/source" rel="noopener">ソースコード（AGPL-3.0）</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="application/json" id="i18n-data">{"ui.h1Root":"無料パスポート写真メーカー","ui.h1Country":"{country}のパスポート写真を無料で作成","ui.subtitle":"12か国のバイオメトリック写真 · 完全無料 · アップロードなし","ui.intro":"規格に合ったパスポート写真を数秒で、完全無料で作成できます。アカウントもアップロードも不要です。顔を検出し、背景を除去し、規定のフレームにトリミングして、すべての要件をチェックします。処理はすべてお使いのブラウザ内で行われます。","ui.privacy":"写真がサーバーに送信されることはありません。","ui.noscript":"このツールを使うには、ブラウザでJavaScriptを有効にしてください。","ui.btnTips":"📷 上手な撮り方","ui.btnCountries":"🌍 対応国とサイズ","ui.countryLabel":"写真の規格（国）","ui.countryAria":"国の写真規格を選択","ui.groupPopular":"人気","ui.groupMore":"その他の国","ui.dzTitle":"ここに写真をドロップ","ui.dzHint":"または{browse} — JPEG / PNG、正面から撮った鮮明な顔写真が最適です","ui.dzBrowse":"クリックして選択","ui.dzNote":"無地の背景で一眼レフ等で撮ったポートレートが最適です。ファイルはどこにもアップロードされません。","ui.chipIdle":"準備完了 · 写真を追加するとモデルを読み込みます","ui.chipLoadingFace":"顔モデルを読み込み中…","ui.chipFaceReady":"顔モデル準備完了 · 背景除去を読み込み中…","ui.chipLoadingBg":"背景除去を読み込み中… {pct}%","ui.chipAllReady":"すべてのモデルの準備完了 · 写真は端末内に残ります","ui.chipNoBg":"準備完了 · 背景除去は利用できません（頭頂は推定）","ui.chipFaceFail":"顔モデルを読み込めませんでした — 接続を確認して再読み込みしてください","ui.loadTitle":"AIモデルを読み込み中…","ui.loadStart":"開始中…","ui.loadFace":"顔モデルを読み込み中…","ui.loadFaceReady":"顔モデル準備完了。背景除去を読み込み中…","ui.loadBg":"背景除去をダウンロード中… {pct}%","ui.loadNote":"初回は約50 MBをダウンロードします。以降はモデルがキャッシュされ、オフラインでも動作します。写真がこの端末から出ることはありません。","ui.loadSkip":"背景除去なしで続行","ui.loadReload":"ページを再読み込み","ui.loadFaceErrTitle":"顔モデルを読み込めませんでした","ui.loadFaceErr":"インターネット接続を確認してページを再読み込みしてください。このモデルがないと処理できません。","ui.envNote":"このブラウザでは現在、背景除去を利用できないため、頭頂は顔から推定されます。写真のトリミングとチェックは行われますが、背景はご自身で確認してください。","ui.processing":"処理中","ui.step1":"顔を検出","ui.step2":"背景を除去","ui.step3":"トリミングと配置","ui.step4":"チェック","ui.original":"元の写真","ui.originalAlt":"アップロードした元の写真","ui.resultTitle":"パスポート写真","ui.btnDownload":"写真をダウンロード","ui.btnSheet":"印刷用シート","ui.btnShowMeas":"計測を表示","ui.btnHideMeas":"計測を非表示","ui.btnNewPhoto":"✕ クリアして新しい写真を追加","ui.reportTitle":"チェックレポート","ui.reportSub":"選択した国の写真規格の各要件を、生成した画像で計測しています。頭部の高さは髪の先端から測っています。頭頂（頭蓋骨の上端）までを基準にする機関もあるため、髪の量が多い場合は、お住まいの国の規定と照らし合わせてください。","ui.originalMeta":"元画像：{w} × {h} px · {mb} MB · {type}","ui.scaledNote":" · 処理のため {w} × {h} px に縮小","ui.resultSummarySize":" · {w} × {h} mm","ui.sizeTag":"{pw} × {ph} px · {w} × {h} mm","ui.resultMeta":"{pw} × {ph} px · {mb} MB JPEG (q{q}) · 頭部の高さ {mm} mm · 頭頂の取得元：{src}","ui.hairSrcMask":"AIマスク","ui.hairSrcEstimate":"推定","ui.verdictPass":"✓ すべてのチェックに合格 — この写真は{country}の規格を満たしています。","ui.verdictFail":"✗ {n}件のチェックが不合格です — 上のリストをご覧ください。","ui.infoDims":"{w} × {h} mm · 頭部 {head}","ui.headMm":"{min}〜{max} mm","ui.headPct":"高さの{min}〜{max}%","ui.bgLabel":"背景 {hex}","ui.srcChecked":"✓ {link}で確認済み（{date}）","ui.srcUnverified":"⚠ 頭部サイズは未確認 — {link}をご確認ください。","ui.srcOfficial":"公式の要件","ui.srcNone":"⚠ 公式情報との照合はまだです — パスポート窓口でご確認ください。","ui.srcGeneric":"ℹ ICAO形式の汎用プロファイルであり、公式のEU規則ではありません — お住まいの国が一覧にある場合はそちらを選んでください。","ui.errNotImage":"このファイルは画像ではありません。JPEGまたはPNGの写真をドロップしてください。","ui.errUnexpected":"写真の処理中に予期しないエラーが発生しました。","ui.errHeic":"このブラウザではHEIC/HEIF形式（iPhoneの標準）の写真を開けません。写真をJPEGで保存または共有する（iPhone：設定 → カメラ → フォーマット → 互換性優先）か、Safariでこのページを開いてください。","ui.errUnreadable":"この画像を読み込めませんでした。JPEGまたはPNGの写真をお試しください。","ui.errPrepare":"写真を準備できませんでした","ui.errSheet":"印刷用シートを作成できませんでした：{msg}","ui.errNoFace":"顔を検出できませんでした。頭部全体がフレームに収まった、1人の鮮明な正面写真を使ってください。","ui.errFaceModel":"顔検出モデルを読み込めませんでした。インターネット接続を確認してページを再読み込みしてください。","ui.footerLead":"無料のパスポート写真ツール","ui.footerRest":"すべてブラウザ内で動作し、サーバーなし、アップロードなし、アカウント不要です。","ui.footerFace":"顔検出：","ui.footerBg":"背景除去：","ui.footerOut":"出力は600 DPI、最大2.5 MB · ICAO Doc 9303のバイオメトリック指針に基づく","ui.footerSource":"ソースコード（AGPL-3.0）","v.outputSize":"出力サイズ {w}×{h} mm（{pw}×{ph} px）","v.outputSizeD":"{pw}×{ph} px、{dpi} DPI","v.fileSize":"ファイルサイズ ≤ {max} MB","v.fileSizeD":"{mb} MB","v.bg":"背景 {hex}","v.bgD":"帯の平均RGB（{r},{g},{b}） — {ref} から {tol} 以内であること","v.bgThin":"帯が細すぎます — 目視で確認してください","v.head":"頭部の高さ {min}〜{max} mm","v.headD":"{mm} mm（規格 {min}〜{max} mm）","v.margin":"髪の上の余白 ≥ {mm} mm","v.marginD":"{v} mm（最小 {mm} mm）","v.eye":"目の位置：上から {min}〜{max}%","v.eyeD":"上から {v}%（規格 {min}〜{max}%）","v.tilt":"頭の傾き ≤ {deg}°","v.tiltD":"{v}°（最大 {deg}°）","v.eyes":"目を開けている","v.eyesD":"まばたき 左 {l} / 右 {r}（しきい値 \u003c {th}）","v.mouth":"口を閉じている","v.mouthD":"あごの開き {v}（しきい値 \u003c {th}）","v.colour":"カラー画像","v.colourD":"R−G標準偏差 {v}（必要値 \u003e {th}）","v.unavailable":"利用不可 — 目視で確認してください","a.hair":"頭頂 — 余白 {mm} mm","a.eye":"目の位置 — {pct}%","a.chin":"あご — {pct}%","a.minHeadroom":"最小余白 {mm} mm","a.scale":"mm目盛り","bg.white":"白","bg.light-grey":"明るいグレー","bg.any-light":"無地の明るい色","c.EU.name":"EU／シェンゲン","c.PL.name":"ポーランド","c.GB.name":"イギリス","c.US.name":"アメリカ","c.CA.name":"カナダ","c.AU.name":"オーストラリア","c.DE.name":"ドイツ","c.FR.name":"フランス","c.JP.name":"日本","c.CN.name":"中国","c.IN.name":"インド","c.NL.name":"オランダ","c.EU.note":"Common 35 × 45 mm layout based on ICAO Doc 9303.","c.PL.note":"White or light uniform background (white preferred), head 31–36 mm, eyes 20–30 mm from the bottom edge.","c.GB.note":"Plain light-coloured background, no shadows; head 29–34 mm from crown to chin.","c.US.note":"2 × 2 inch photo; head 1 to 1⅜ inch (50–69% of the height), eyes 56–69% of the height from the bottom.","c.CA.note":"50 × 70 mm photo; face 31–36 mm from chin to crown on a plain white or light background.","c.AU.note":"Plain light background, head 32–36 mm from the top of the head to the chin, shoulders visible.","c.DE.note":"Biometric photo: face 32–36 mm, plain light background.","c.FR.note":"Plain, uniform, light background; face 32–36 mm from chin to crown, hair excluded.","c.JP.note":"背景は白、影なし、自然な表情。頭部は約32〜36 mm。","c.CN.note":"33 × 48 mm photo; head 28–33 mm, white background.","c.IN.note":"2 × 2 inch photo in colour, white background.","c.NL.note":"Light grey, light blue or white background; face 26–30 mm from chin to crown."}</script>
+  <script type="module" src="../js/app.min.js"></script>
+</body>
+</html>

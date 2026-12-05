@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<!--
+  Page TEMPLATE. tools/build-pages.mjs turns it into one static page per country
+  and language (dist/index.html, dist/poland/index.html, ...). Placeholders are
+  written with double curly braces: a plain name for a value, "t:" plus a key for
+  translated text, and "html:" plus a name for raw HTML built by the generator.
+-->
+<html lang="de" data-country="DE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passfoto online erstellen: Deutschland, 35×45 mm, kostenlos</title>
+  <meta name="description" content="Passfoto für Deutschland online erstellen: 35×45 mm, Kopf 32–36 mm, Hintergrund hellgrau. Kostenlos, prüft alle Regeln, und Ihr Foto verlässt Ihr Gerät nie." />
+  <link rel="canonical" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <meta name="robots" content="index, follow" />
+  <link rel="alternate" hreflang="en" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <link rel="alternate" hreflang="pl-PL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/poland/" />
+  <link rel="alternate" hreflang="en-GB" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-kingdom/" />
+  <link rel="alternate" hreflang="en-US" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/united-states/" />
+  <link rel="alternate" hreflang="en-CA" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/canada/" />
+  <link rel="alternate" hreflang="en-AU" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/australia/" />
+  <link rel="alternate" hreflang="de-DE" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <link rel="alternate" hreflang="fr-FR" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/france/" />
+  <link rel="alternate" hreflang="ja-JP" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/japan/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/china/" />
+  <link rel="alternate" hreflang="en-IN" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/india/" />
+  <link rel="alternate" hreflang="nl-NL" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/netherlands/" />
+  <link rel="alternate" hreflang="x-default" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Passfoto online erstellen: Deutschland, 35×45 mm, kostenlos" />
+  <meta property="og:description" content="Passfoto für Deutschland online erstellen: 35×45 mm, Kopf 32–36 mm, Hintergrund hellgrau. Kostenlos, prüft alle Regeln, und Ihr Foto verlässt Ihr Gerät nie." />
+  <meta property="og:url" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/" />
+  <meta property="og:site_name" content="Passfoto-Studio" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kostenloser Passfoto-Generator: biometrische Fotos für 12 Länder, mit einem 35-mal-45-mm-Rahmen und Messlinien für Kopfhöhe und Augenlinie" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Passfoto online erstellen: Deutschland, 35×45 mm, kostenlos" />
+  <meta name="twitter:description" content="Passfoto für Deutschland online erstellen: 35×45 mm, Kopf 32–36 mm, Hintergrund hellgrau. Kostenlos, prüft alle Regeln, und Ihr Foto verlässt Ihr Gerät nie." />
+  <meta name="twitter:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Passfoto-Studio","url":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/","description":"Kostenloser Passfoto-Generator und -Prüfer mit biometrischen Vorgaben für 12 Länder. Gesichtserkennung und Hintergrundentfernung laufen im Browser, es wird nichts hochgeladen.","inLanguage":"de-DE","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/"},{"@type":"ListItem","position":2,"name":"Deutschland","item":"https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/germany/"}]}]</script>
+
+  <!-- Cross-origin isolation on GitHub Pages: a tiny service worker adds the COOP/COEP
+       headers Pages cannot send, enabling multithreaded WebAssembly for background
+       removal. Reloads at most once; add ?nosw to the URL to switch it off. -->
+  <script>
+  (function () {
+    var sw = navigator.serviceWorker;
+    if (!sw || !window.isSecureContext) return;
+    if (/[?&]nosw\b/.test(location.search)) {
+      sw.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+      return;
+    }
+    if (self.crossOriginIsolated) return;           // already isolated (e.g. real headers)
+    function reloadOnce() {
+      var last = Number(sessionStorage.getItem('coiReload') || 0);
+      if (Date.now() - last < 5000) return;          // never loop
+      sessionStorage.setItem('coiReload', String(Date.now()));
+      location.reload();
+    }
+    sw.addEventListener('controllerchange', reloadOnce);   // first visit: worker took over
+    sw.register('../coi-sw.js').then(function (reg) {
+      if (reg.active && !sw.controller) reloadOnce();       // e.g. after a hard refresh
+    }).catch(function () { /* unsupported or blocked: the app falls back gracefully */ });
+  })();
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/style.min.css" />
+
+  <!-- Import map: the IMGly background remover dynamically imports the bare
+       specifier "onnxruntime-web"; resolve it to the self-contained CDN ESM
+       bundles (wasm inlined, so no extra file fetches). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
+      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="2" width="18" height="20" rx="2" />
+          <circle cx="12" cy="9" r="3.4" />
+          <path d="M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6" />
+        </svg>
+        <div>
+          <h1>Kostenloses Passfoto: Deutschland</h1>
+          <p>Biometrische Fotos für 12 Länder · 100 % kostenlos · nichts wird hochgeladen</p>
+        </div>
+      </div>
+      <div id="modelStatus" class="status-chip idle" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="modelStatusText">Bereit · Modelle laden, sobald Sie ein Foto hinzufügen</span>
+      </div>
+    </header>
+
+    <!-- Intro (visible, crawlable) + jump links -->
+    <div class="seo-intro">
+      <p>Erstellen Sie in Sekunden ein biometrisches Passfoto nach Vorgabe, völlig kostenlos! Kein Konto und kein Upload nötig. Das Tool erkennt Ihr Gesicht, entfernt den Hintergrund, schneidet auf den exakten biometrischen Bildausschnitt zu und prüft jede Anforderung. Alles läuft lokal in Ihrem Browser. <strong class="privacy-note">Ihr Foto wird nie an einen Server gesendet.</strong></p>
+      <div class="info-links">
+        <a class="btn" href="#tips">📷 So gelingt ein gutes Foto</a>
+        <a class="btn ghost" href="#countries">🌍 Unterstützte Länder und Größen</a>
+      </div>
+    </div>
+    <noscript><p class="env-note">Dieses Tool benötigt JavaScript in Ihrem Browser.</p></noscript>
+
+    <!-- ================= Upload ================= -->
+    <section id="uploadSection" class="card upload-card">
+      <!-- Blocks the tool (not the page) while the AI models download -->
+      <div id="loadingOverlay" class="loading-overlay hidden" role="status" aria-live="polite">
+        <div class="loading-box">
+          <div id="loadingSpinner" class="big-spinner" aria-hidden="true"></div>
+          <p id="loadingTitle" class="loading-title">KI-Modelle werden geladen…</p>
+          <p id="loadingDetail" class="loading-detail">Wird gestartet…</p>
+          <div class="progress-track"><div id="loadingBar" class="progress-fill"></div></div>
+          <p class="loading-note">Beim ersten Besuch werden etwa 50 MB heruntergeladen. Danach sind die Modelle zwischengespeichert und das Tool funktioniert offline. Ihre Fotos verlassen dieses Gerät nie.</p>
+          <div class="loading-actions">
+            <button id="loadingSkip" class="btn hidden" type="button">Ohne Hintergrundentfernung fortfahren</button>
+            <button id="loadingReload" class="btn primary hidden" type="button">Seite neu laden</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Country picker -->
+      <div class="country-block">
+        <label class="country-label" for="countrySelect">Fotovorgabe (Land)</label>
+        <select id="countrySelect" class="country-select"></select>
+        <div id="countryInfo" class="country-info"></div>
+      </div>
+
+      <div id="dropZone" class="dropzone" tabindex="0" role="button">
+        <svg class="dz-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16V4m0 0l-4 4m4-4l4 4" />
+          <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+        </svg>
+        <p class="dz-title">Foto hier ablegen</p>
+        <p class="dz-hint">oder <span class="link">zum Auswählen klicken</span> — JPEG / PNG, am besten ein klares Foto von vorn</p>
+        <p class="dz-note">Ein Porträt von einer Kamera vor einem einfarbigen Hintergrund liefert das beste Ergebnis. Dateien werden nie irgendwohin hochgeladen.</p>
+        <input type="file" id="fileInput" accept="image/*" hidden />
+      </div>
+      <p id="envNote" class="env-note hidden" role="status"></p>
+    </section>
+
+    <!-- ================= Processing ================= -->
+    <section id="processingSection" class="card hidden">
+      <p class="section-label">Verarbeitung</p>
+      <ol class="steps" id="stepsList">
+        <li class="step" data-step="1">
+          <span class="step-icon"><span class="step-num">1</span></span>
+          <span class="step-label">Gesicht erkennen</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="2">
+          <span class="step-icon"><span class="step-num">2</span></span>
+          <span class="step-label">Hintergrund entfernen</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="3">
+          <span class="step-icon"><span class="step-num">3</span></span>
+          <span class="step-label">Zuschneiden und ausrichten</span>
+          <span class="step-state"></span>
+        </li>
+        <li class="step" data-step="4">
+          <span class="step-icon"><span class="step-num">4</span></span>
+          <span class="step-label">Prüfen</span>
+          <span class="step-state"></span>
+        </li>
+      </ol>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+    </section>
+
+    <!-- ================= Results ================= -->
+    <section id="resultSection" class="hidden">
+      <div class="result-toolbar">
+        <p id="resultSummary" class="result-summary"></p>
+        <button id="newPhotoBtn" class="btn" type="button">✕ Zurücksetzen und neues Foto hinzufügen</button>
+      </div>
+      <div class="result-grid">
+        <div class="card image-card">
+          <p class="section-label">Original</p>
+          <div class="image-frame orig">
+            <img id="originalPreview" alt="Hochgeladenes Originalfoto" />
+          </div>
+          <p id="originalMeta" class="image-meta"></p>
+        </div>
+        <div class="card image-card">
+          <p class="section-label">Passfoto <span id="sizeTag" class="tag">—</span></p>
+          <div class="image-frame result">
+            <canvas id="resultCanvas" width="827" height="1063"></canvas>
+          </div>
+          <p id="resultMeta" class="image-meta"></p>
+          <div class="button-row">
+            <button id="downloadBtn" class="btn primary" type="button" disabled>Foto herunterladen</button>
+            <button id="sheetBtn" class="btn" type="button" disabled>Druckbogen</button>
+            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>Messungen anzeigen</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Validation report -->
+      <div class="card report-card">
+        <p class="section-label">Prüfbericht</p>
+        <p class="report-sub">Jede Anforderung der gewählten Landesvorgabe, gemessen am erzeugten Bild. Die Kopfhöhe wird ab dem obersten Haaransatz gemessen; manche Behörden messen bis zum Scheitel des Kopfes. Bei viel Haar sollten Sie das Ergebnis daher mit den Regeln Ihres Landes abgleichen.</p>
+        <ul id="checksList" class="checks"></ul>
+        <p id="verdict" class="verdict"></p>
+      </div>
+    </section>
+
+    <!-- ================= Visible content (requirements, how it works, tips, FAQ, other countries) ================= -->
+    <section class="card content" id="requirements">
+      <h2>Passfoto-Anforderungen: Deutschland</h2>
+      <table class="req-table">
+        <tbody>
+          <tr><th scope="row">Fotogröße</th><td>35 × 45 mm</td></tr>
+          <tr><th scope="row">Kopfhöhe (Kinn bis oberes Kopfende)</th><td>32–36 mm</td></tr>
+          <tr><th scope="row">Hintergrund in diesem Tool</th><td>hellgrau (#F0F0F0)</td></tr>
+          <tr><th scope="row">Ausgabe dieses Tools</th><td>827 × 1063 px bei 600 DPI, JPEG unter 2,5 MB</td></tr>
+          <tr><th scope="row">Offizielle Quelle</th><td><a href="https://uk.diplo.de/uk-de/02/reisepass-und-personalausweis/passfotos-2455552" rel="noopener">Auswärtiges Amt (German Foreign Office)</a> (geprüft am 2026-12-05)</td></tr>
+        </tbody>
+      </table>
+      <h3>Was die offiziellen Vorgaben sagen</h3>
+      <ul class="facts">
+        <li>Fotogröße 35 × 45 mm.</li>
+        <li>Das Gesicht vom Kinn bis zum oberen Kopfende, ohne Berücksichtigung der Frisur, muss 32–36 mm hoch sein (70–80 % des Fotos).</li>
+        <li>Die Behörden orientieren sich an der amtlichen Foto-Mustertafel, die das Bundesministerium des Innern und das Auswärtige Amt veröffentlichen.</li>
+      </ul>
+    </section>
+
+    <section class="card content" id="how">
+      <h2>So funktioniert es</h2>
+      <ol class="how-list">
+        <li>Wählen Sie Ihr Land und fügen Sie ein mit Handy oder Kamera aufgenommenes Foto hinzu.</li>
+        <li>Das Tool findet Ihr Gesicht sowie die genaue Lage von Kinn und Augen.</li>
+        <li>Es entfernt den Hintergrund und ersetzt ihn durch die Farbe, die Ihr Land verlangt.</li>
+        <li>Es schneidet auf den offiziellen Ausschnitt zu und prüft Kopfgröße, Ränder, Augenlinie, Neigung, Augen und Mund. Danach laden Sie das Foto oder einen Druckbogen herunter.</li>
+      </ol>
+    </section>
+
+    <section class="card content" id="tips">
+      <h2>So gelingt ein gutes Passfoto</h2>
+      <p>Ein gutes Ausgangsfoto macht alles leichter. Handy oder Spiegelreflexkamera funktionieren beide; entscheidend sind Licht, Abstand und eine einfarbige Wand.</p>
+      <svg class="setup-diagram" viewBox="0 0 360 230" role="img" aria-label="Aufbau von oben: eine einfarbige Wand hinter Ihnen, Sie stehen 0,5 bis 1 Meter davor, die Kamera 1,5 bis 2 Meter entfernt auf Augenhöhe, weiches Fensterlicht neben der Kamera">
+        <rect x="20" y="10" width="320" height="14" rx="3" fill="#dde5f5"/>
+        <text x="180" y="21" text-anchor="middle" font-size="10" fill="#5b6478">einfarbige, helle Wand</text>
+        <circle cx="180" cy="95" r="16" fill="#1d4ed8"/>
+        <text x="180" y="99" text-anchor="middle" font-size="10" fill="#fff">Sie</text>
+        <path d="M262 24 V80" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="56" font-size="10" fill="#5b6478">0,5–1 m</text>
+        <rect x="165" y="190" width="30" height="20" rx="4" fill="#14213d"/>
+        <circle cx="180" cy="200" r="5" fill="#8b93a7"/>
+        <text x="180" y="224" text-anchor="middle" font-size="10" fill="#5b6478">Kamera auf Augenhöhe</text>
+        <path d="M262 112 V190" stroke="#667085" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text x="270" y="154" font-size="10" fill="#5b6478">1,5–2 m</text>
+        <rect x="40" y="176" width="46" height="34" rx="4" fill="#fde68a" stroke="#f59e0b"/>
+        <text x="63" y="197" text-anchor="middle" font-size="9" fill="#92400e">Fenster /</text>
+        <text x="63" y="207" text-anchor="middle" font-size="9" fill="#92400e">weiches Licht</text>
+        <path d="M90 180 L162 112" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="#667085"/></marker></defs>
+      </svg>
+      <div class="tips-grid">
+        <div>
+          <h3 class="tips-do">Empfohlen</h3>
+          <ul class="tip-list do">
+            <li>Blicken Sie gerade in die Kamera, der Kopf ist waagerecht.</li>
+            <li>Neutraler Ausdruck: Mund geschlossen, Augen offen und gut sichtbar.</li>
+            <li>Gleichmäßiges, weiches Licht von vorn. Stellen Sie sich vor ein Fenster oder nutzen Sie zwei Lampen links und rechts der Kamera.</li>
+            <li>Eine einfarbige, helle Wand hinter Ihnen, 0,5–1 m entfernt, damit Ihr Schatten nicht auf die Wand fällt.</li>
+            <li>Kamera auf Augenhöhe, 1,5–2 m entfernt, dann heranzoomen. Weitwinkelobjektive vermeiden.</li>
+            <li>Lassen Sie Platz um Kopf und Schultern und schneiden Sie das Foto nicht selbst zu.</li>
+            <li>Verwenden Sie das Original in voller Auflösung. Der Kopf sollte mindestens etwa 900 px hoch sein.</li>
+            <li>Haare aus dem Gesicht, Augenbrauen und Augen vollständig sichtbar, Alltagskleidung, die sich von der Wand abhebt.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="tips-avoid">Vermeiden</h3>
+          <ul class="tip-list avoid">
+            <li>Blitz direkt aufs Gesicht: Blendung, glänzende Haut und rote Augen.</li>
+            <li>Licht von einer Seite oder von hinten, zum Beispiel ein Fenster hinter Ihnen.</li>
+            <li>Schatten im Gesicht oder der Schatten Ihres Kopfes an der Wand.</li>
+            <li>Gemusterte, dunkle oder strukturierte Hintergründe und Wände in Hautfarbe.</li>
+            <li>Schiefer Kopf, Kinn gehoben oder gesenkt, Blick zur Seite.</li>
+            <li>Lächeln, Stirnrunzeln oder offener Mund.</li>
+            <li>Selfie mit ausgestrecktem Arm, Schönheitsfilter und jede Art von Retusche.</li>
+            <li>Brillen mit Spiegelungen, Kopfbedeckungen (außer aus religiösen oder medizinischen Gründen) und alte Fotos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card content" id="faq">
+      <h2>Häufige Fragen</h2>
+        <div class="faq-item">
+          <h3>Ist dieser Passfoto-Generator wirklich kostenlos und privat?</h3>
+          <p>Ja. Er ist kostenlos, braucht kein Konto und läuft vollständig in Ihrem Browser. Ihr Foto wird nie hochgeladen. Nur die App-Dateien und die KI-Modelle werden einmal heruntergeladen und danach zwischengespeichert.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Welche Größe hat ein Passfoto für Deutschland?</h3>
+          <p>Das Foto ist 35 × 45 mm groß, und der Kopf vom Kinn bis zum oberen Kopfende muss 32–36 mm betragen.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Welche Hintergrundfarbe braucht ein Passfoto für Deutschland?</h3>
+          <p>Dieses Tool verwendet den Hintergrund hellgrau (#F0F0F0). Den genauen Wortlaut finden Sie in den offiziellen Vorgaben oben.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Kann ich ein Foto vom Handy oder von einer Spiegelreflexkamera verwenden?</h3>
+          <p>Ja. Verwenden Sie das Original in voller Auflösung, blicken Sie bei gleichmäßigem Licht in die Kamera und lassen Sie Platz um Kopf und Schultern. Den Zuschnitt übernimmt das Tool.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Wird mein Foto akzeptiert?</h3>
+          <p>Das Tool prüft Größe, Kopfhöhe, Ränder, Augenlinie, Neigung, Augen, Mund, Farbe und Hintergrund, kann die Annahme aber nicht garantieren. Blendung, Schatten und Ausdruck beurteilen Sie am besten selbst, und maßgeblich sind immer die Regeln Ihrer Passbehörde.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Funktioniert es auf dem Handy?</h3>
+          <p>Ja, in einem aktuellen Handy-Browser. Sehr große Fotos werden automatisch verkleinert. HEIC-Fotos müssen eventuell zuerst als JPEG gespeichert werden.</p>
+        </div>
+    </section>
+
+    <section class="card content" id="countries">
+      <h2>Passfoto-Anforderungen nach Land</h2>
+      <p>Wählen Sie Ihr Land für die genaue Größe, Kopfhöhe und den Hintergrund, wenn möglich in Ihrer Sprache.</p>
+      <ul class="country-links">
+          <li><a href="../" hreflang="en" lang="en">🇪🇺 Passfoto: EU / Schengen</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../poland/" hreflang="pl-PL" lang="pl">🇵🇱 Passfoto: Polen</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-kingdom/" hreflang="en-GB" lang="en-GB">🇬🇧 Passfoto: Vereinigtes Königreich</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../united-states/" hreflang="en-US" lang="en-US">🇺🇸 Passfoto: Vereinigte Staaten</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../canada/" hreflang="en-CA" lang="en-CA">🇨🇦 Passfoto: Kanada</a> <span class="cl-size">50×70 mm</span></li>
+          <li><a href="../australia/" hreflang="en-AU" lang="en-AU">🇦🇺 Passfoto: Australien</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../germany/" hreflang="de-DE" aria-current="page">🇩🇪 Passfoto: Deutschland</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../france/" hreflang="fr-FR" lang="fr">🇫🇷 Passfoto: Frankreich</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../japan/" hreflang="ja-JP" lang="ja">🇯🇵 Passfoto: Japan</a> <span class="cl-size">35×45 mm</span></li>
+          <li><a href="../china/" hreflang="zh-CN" lang="zh-CN">🇨🇳 Passfoto: China</a> <span class="cl-size">33×48 mm</span></li>
+          <li><a href="../india/" hreflang="en-IN" lang="en-IN">🇮🇳 Passfoto: Indien</a> <span class="cl-size">51×51 mm</span></li>
+          <li><a href="../netherlands/" hreflang="nl-NL" lang="nl">🇳🇱 Passfoto: Niederlande</a> <span class="cl-size">35×45 mm</span></li>
+      </ul>
+    </section>
+
+    <p class="disclaimer">Dies ist ein unabhängiges Tool ohne Verbindung zu einer Regierung. Die Anforderungen ändern sich, bitte bestätigen Sie sie vor dem Druck bei Ihrer Passbehörde.</p>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Kostenloses Passfoto-Tool</strong> — läuft zu 100 % in Ihrem Browser, ohne Server, ohne Upload und ohne Konto.
+        Gesichtserkennung: <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
+        Hintergrundentfernung: <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
+        Ausgabe mit 600 DPI, max. 2,5 MB · basiert auf den biometrischen Vorgaben von ICAO Doc 9303 ·
+        <a href="https://github.com/mohsenie/EU-ICAO_Biometric_Passport_Photo_Validator/tree/source" rel="noopener">Quellcode (AGPL-3.0)</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="application/json" id="i18n-data">{"ui.h1Root":"Kostenloser Passfoto-Generator","ui.h1Country":"Kostenloses Passfoto: {country}","ui.subtitle":"Biometrische Fotos für 12 Länder · 100 % kostenlos · nichts wird hochgeladen","ui.intro":"Erstellen Sie in Sekunden ein biometrisches Passfoto nach Vorgabe, völlig kostenlos! Kein Konto und kein Upload nötig. Das Tool erkennt Ihr Gesicht, entfernt den Hintergrund, schneidet auf den exakten biometrischen Bildausschnitt zu und prüft jede Anforderung. Alles läuft lokal in Ihrem Browser.","ui.privacy":"Ihr Foto wird nie an einen Server gesendet.","ui.noscript":"Dieses Tool benötigt JavaScript in Ihrem Browser.","ui.btnTips":"📷 So gelingt ein gutes Foto","ui.btnCountries":"🌍 Unterstützte Länder und Größen","ui.countryLabel":"Fotovorgabe (Land)","ui.countryAria":"Fotovorgabe des Landes wählen","ui.groupPopular":"Beliebt","ui.groupMore":"Weitere Länder","ui.dzTitle":"Foto hier ablegen","ui.dzHint":"oder {browse} — JPEG / PNG, am besten ein klares Foto von vorn","ui.dzBrowse":"zum Auswählen klicken","ui.dzNote":"Ein Porträt von einer Kamera vor einem einfarbigen Hintergrund liefert das beste Ergebnis. Dateien werden nie irgendwohin hochgeladen.","ui.chipIdle":"Bereit · Modelle laden, sobald Sie ein Foto hinzufügen","ui.chipLoadingFace":"Gesichtsmodell wird geladen…","ui.chipFaceReady":"Gesichtsmodell bereit · Hintergrundentfernung wird geladen…","ui.chipLoadingBg":"Hintergrundentfernung wird geladen… {pct} %","ui.chipAllReady":"Alle Modelle bereit · das Foto bleibt auf Ihrem Gerät","ui.chipNoBg":"Bereit · Hintergrundentfernung nicht verfügbar (Scheitel geschätzt)","ui.chipFaceFail":"Gesichtsmodell konnte nicht geladen werden — Verbindung prüfen und neu laden","ui.loadTitle":"KI-Modelle werden geladen…","ui.loadStart":"Wird gestartet…","ui.loadFace":"Gesichtsmodell wird geladen…","ui.loadFaceReady":"Gesichtsmodell bereit. Hintergrundentfernung wird geladen…","ui.loadBg":"Hintergrundentfernung wird heruntergeladen… {pct} %","ui.loadNote":"Beim ersten Besuch werden etwa 50 MB heruntergeladen. Danach sind die Modelle zwischengespeichert und das Tool funktioniert offline. Ihre Fotos verlassen dieses Gerät nie.","ui.loadSkip":"Ohne Hintergrundentfernung fortfahren","ui.loadReload":"Seite neu laden","ui.loadFaceErrTitle":"Gesichtsmodell konnte nicht geladen werden","ui.loadFaceErr":"Prüfen Sie Ihre Internetverbindung und laden Sie die Seite neu. Ohne das Modell kann nichts verarbeitet werden.","ui.envNote":"Die Hintergrundentfernung ist in diesem Browser derzeit nicht verfügbar, daher wird der Scheitel anhand Ihres Gesichts geschätzt. Das Foto wird trotzdem zugeschnitten und geprüft, bitte kontrollieren Sie den Hintergrund aber selbst.","ui.processing":"Verarbeitung","ui.step1":"Gesicht erkennen","ui.step2":"Hintergrund entfernen","ui.step3":"Zuschneiden und ausrichten","ui.step4":"Prüfen","ui.original":"Original","ui.originalAlt":"Hochgeladenes Originalfoto","ui.resultTitle":"Passfoto","ui.btnDownload":"Foto herunterladen","ui.btnSheet":"Druckbogen","ui.btnShowMeas":"Messungen anzeigen","ui.btnHideMeas":"Messungen ausblenden","ui.btnNewPhoto":"✕ Zurücksetzen und neues Foto hinzufügen","ui.reportTitle":"Prüfbericht","ui.reportSub":"Jede Anforderung der gewählten Landesvorgabe, gemessen am erzeugten Bild. Die Kopfhöhe wird ab dem obersten Haaransatz gemessen; manche Behörden messen bis zum Scheitel des Kopfes. Bei viel Haar sollten Sie das Ergebnis daher mit den Regeln Ihres Landes abgleichen.","ui.originalMeta":"Quelle: {w} × {h} px · {mb} MB · {type}","ui.scaledNote":" · für die Verarbeitung auf {w} × {h} px verkleinert","ui.resultSummarySize":" · {w} × {h} mm","ui.sizeTag":"{pw} × {ph} px · {w} × {h} mm","ui.resultMeta":"{pw} × {ph} px · {mb} MB JPEG (q{q}) · Kopfhöhe {mm} mm · Scheitel aus: {src}","ui.hairSrcMask":"KI-Maske","ui.hairSrcEstimate":"Schätzung","ui.verdictPass":"✓ Alle Prüfungen bestanden — das Foto erfüllt die Passfoto-Vorgabe: {country}.","ui.verdictFail":"✗ {n} Prüfung(en) nicht bestanden — siehe Liste oben.","ui.infoDims":"{w} × {h} mm · Kopf {head}","ui.headMm":"{min}–{max} mm","ui.headPct":"{min}–{max} % der Höhe","ui.bgLabel":"Hintergrund {hex}","ui.srcChecked":"✓ Geprüft anhand von {link} ({date})","ui.srcUnverified":"⚠ Kopfhöhe nicht verifiziert — siehe {link}.","ui.srcOfficial":"offizielle Anforderungen","ui.srcNone":"⚠ Noch nicht mit einer offiziellen Quelle abgeglichen — bitte bei Ihrer Passbehörde bestätigen.","ui.srcGeneric":"ℹ Allgemeines Profil nach ICAO-Art, keine offizielle EU-Regel — wählen Sie Ihr Land, falls es aufgeführt ist.","ui.errNotImage":"Diese Datei ist kein Bild. Bitte legen Sie ein JPEG- oder PNG-Foto ab.","ui.errUnexpected":"Unerwarteter Fehler bei der Verarbeitung des Fotos.","ui.errHeic":"Dieser Browser kann HEIC/HEIF-Fotos (iPhone-Standard) nicht öffnen. Speichern oder teilen Sie das Foto als JPEG (iPhone: Einstellungen → Kamera → Formate → Maximale Kompatibilität) oder öffnen Sie diese Seite in Safari.","ui.errUnreadable":"Dieses Bild konnte nicht gelesen werden. Bitte versuchen Sie ein JPEG- oder PNG-Foto.","ui.errPrepare":"Das Foto konnte nicht vorbereitet werden","ui.errSheet":"Der Druckbogen konnte nicht erstellt werden: {msg}","ui.errNoFace":"Kein Gesicht erkannt. Verwenden Sie ein klares Frontalfoto einer Person, bei dem der ganze Kopf im Bild ist.","ui.errFaceModel":"Das Modell zur Gesichtserkennung konnte nicht geladen werden. Prüfen Sie Ihre Internetverbindung und laden Sie die Seite neu.","ui.footerLead":"Kostenloses Passfoto-Tool","ui.footerRest":"läuft zu 100 % in Ihrem Browser, ohne Server, ohne Upload und ohne Konto.","ui.footerFace":"Gesichtserkennung:","ui.footerBg":"Hintergrundentfernung:","ui.footerOut":"Ausgabe mit 600 DPI, max. 2,5 MB · basiert auf den biometrischen Vorgaben von ICAO Doc 9303","ui.footerSource":"Quellcode (AGPL-3.0)","v.outputSize":"Ausgabegröße {w}×{h} mm ({pw}×{ph} px)","v.outputSizeD":"{pw}×{ph} px bei {dpi} DPI","v.fileSize":"Dateigröße ≤ {max} MB","v.fileSizeD":"{mb} MB","v.bg":"Hintergrund {hex}","v.bgD":"Streifen-Mittelwert RGB ({r},{g},{b}) — muss innerhalb von {tol} um {ref} liegen","v.bgThin":"Streifen zu schmal — bitte visuell prüfen","v.head":"Kopfhöhe {min}–{max} mm","v.headD":"{mm} mm (Vorgabe {min}–{max} mm)","v.margin":"Abstand über dem Haar ≥ {mm} mm","v.marginD":"{v} mm (min. {mm} mm)","v.eye":"Augenhöhe {min}–{max} % von oben","v.eyeD":"{v} % von oben (Vorgabe {min}–{max} %)","v.tilt":"Kopfneigung ≤ {deg}°","v.tiltD":"{v}° (max. {deg}°)","v.eyes":"Augen geöffnet","v.eyesD":"Lidschlag L {l} / R {r} (Schwelle \u003c {th})","v.mouth":"Mund geschlossen","v.mouthD":"Kieferöffnung {v} (Schwelle \u003c {th})","v.colour":"Farbbild","v.colourD":"Std.abw. R−G {v} (erforderlich \u003e {th})","v.unavailable":"nicht verfügbar — bitte visuell prüfen","a.hair":"Scheitel — {mm} mm Abstand","a.eye":"Augenlinie — {pct} %","a.chin":"Kinn — {pct} %","a.minHeadroom":"Mindestabstand {mm} mm","a.scale":"mm-Skala","bg.white":"weiß","bg.light-grey":"hellgrau","bg.any-light":"einfarbig hell","c.EU.name":"EU / Schengen","c.PL.name":"Polen","c.GB.name":"Vereinigtes Königreich","c.US.name":"Vereinigte Staaten","c.CA.name":"Kanada","c.AU.name":"Australien","c.DE.name":"Deutschland","c.FR.name":"Frankreich","c.JP.name":"Japan","c.CN.name":"China","c.IN.name":"Indien","c.NL.name":"Niederlande","c.EU.note":"Common 35 × 45 mm layout based on ICAO Doc 9303.","c.PL.note":"White or light uniform background (white preferred), head 31–36 mm, eyes 20–30 mm from the bottom edge.","c.GB.note":"Plain light-coloured background, no shadows; head 29–34 mm from crown to chin.","c.US.note":"2 × 2 inch photo; head 1 to 1⅜ inch (50–69% of the height), eyes 56–69% of the height from the bottom.","c.CA.note":"50 × 70 mm photo; face 31–36 mm from chin to crown on a plain white or light background.","c.AU.note":"Plain light background, head 32–36 mm from the top of the head to the chin, shoulders visible.","c.DE.note":"Biometrisches Foto: Gesicht 32–36 mm, einfarbiger heller Hintergrund.","c.FR.note":"Plain, uniform, light background; face 32–36 mm from chin to crown, hair excluded.","c.JP.note":"White background, no shadows, natural expression; head about 32–36 mm.","c.CN.note":"33 × 48 mm photo; head 28–33 mm, white background.","c.IN.note":"2 × 2 inch photo in colour, white background.","c.NL.note":"Light grey, light blue or white background; face 26–30 mm from chin to crown."}</script>
+  <script type="module" src="../js/app.min.js"></script>
+</body>
+</html>
