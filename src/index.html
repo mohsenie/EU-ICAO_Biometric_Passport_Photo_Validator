@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<!--
+  Page TEMPLATE. tools/build-pages.mjs turns it into one static page per country
+  and language (dist/index.html, dist/poland/index.html, ...). Placeholders are
+  written with double curly braces: a plain name for a value, "t:" plus a key for
+  translated text, and "html:" plus a name for raw HTML built by the generator.
+-->
+<html lang="{{lang}}" data-country="{{countryCode}}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{{html:headSeo}}
 
   <!-- Cross-origin isolation on GitHub Pages: a tiny service worker adds the COOP/COEP
        headers Pages cannot send, enabling multithreaded WebAssembly for background
@@ -23,77 +30,29 @@
       location.reload();
     }
     sw.addEventListener('controllerchange', reloadOnce);   // first visit: worker took over
-    sw.register('coi-sw.js').then(function (reg) {
+    sw.register('{{prefix}}coi-sw.js').then(function (reg) {
       if (reg.active && !sw.controller) reloadOnce();       // e.g. after a hard refresh
     }).catch(function () { /* unsupported or blocked: the app falls back gracefully */ });
   })();
   </script>
 
-  <!-- ═══ Primary SEO ═══ -->
-  <title>Free Passport Photo Maker — Biometric, 12 Countries, No Upload</title>
-  <meta name="description" content="Free online passport photo tool. Crop any photo to biometric spec for Poland, EU/Schengen, UK, USA, Canada, Germany, France, Australia, Japan and more. AI face detection, background removal, full validation — everything runs in your browser. No upload, no account, no cost." />
-  <meta name="keywords" content="passport photo, free passport photo, biometric passport photo, passport photo online, passport photo maker, passport photo generator, EU passport photo, UK passport photo, US passport photo, 35x45mm photo, ICAO photo, visa photo" />
-  <link rel="canonical" href="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="{{prefix}}css/style.min.css" />
 
-  <!-- ═══ Open Graph (social previews) ═══ -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Free Passport Photo Maker — Biometric, 12 Countries" />
-  <meta property="og:description" content="Free online tool to generate and validate biometric passport photos for 12 countries. AI background removal, face detection, full spec validation. Runs 100% in your browser — your photo never leaves your device." />
-  <meta property="og:url" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/" />
-  <meta property="og:site_name" content="Passport Photo Studio" />
-  <meta property="og:locale" content="en_GB" />
-  <meta property="og:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Free Passport Photo Maker: biometric photos for 12 countries, with a 35 by 45 mm photo frame showing head height and eye line measurements" />
-
-  <!-- ═══ Twitter / X card ═══ -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Free Passport Photo Maker — 12 Countries" />
-  <meta name="twitter:description" content="Biometric passport photos for EU, UK, USA, Canada and more. Free, private, no uploads. Runs in your browser." />
-  <meta name="twitter:image" content="https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/og-image.png" />
-
-  <!-- ═══ Robots ═══ -->
-  <meta name="robots" content="index, follow" />
-
-  <!-- ═══ Schema.org WebApplication ═══ -->
-  <script type="application/ld+json">
+  <!-- Import map: the IMGly background remover dynamically imports the bare
+       specifier "onnxruntime-web"; resolve it to the self-contained CDN ESM
+       bundles (wasm inlined, so no extra file fetches). -->
+  <script type="importmap">
   {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Passport Photo Studio",
-    "url": "https://mohsenie.github.io/EU-ICAO_Biometric_Passport_Photo_Validator/",
-    "description": "Free online passport photo generator and validator. Supports biometric specs for 12 countries including EU/Schengen, UK, USA, Canada, Germany, France, Australia and Japan. AI face detection and background removal run entirely in your browser — no uploads.",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "featureList": [
-      "AI face detection",
-      "Automatic background removal",
-      "Biometric crop and framing",
-      "Full spec validation",
-      "12 country profiles",
-      "Print sheet generation",
-      "No upload — runs in browser"
-    ]
+    "imports": {
+      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
+      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
+    }
   }
   </script>
-
-  <!-- ═══ Favicon ═══ -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='2' width='18' height='20' rx='2' fill='%231d4ed8'/%3E%3Ccircle cx='12' cy='9' r='3.4' fill='%23fff'/%3E%3Cpath d='M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6' fill='%23fff'/%3E%3C/svg%3E" />
-
-  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Full-page block shown while the AI models download -->
-<noscript><style>.loading-overlay{display:none}</style></noscript>
-
   <div class="page">
-
     <!-- ================= Header ================= -->
     <header class="site-header">
       <div class="brand">
@@ -103,62 +62,58 @@
           <path d="M5.5 19c.8-3 3.4-4.6 6.5-4.6s5.7 1.6 6.5 4.6" />
         </svg>
         <div>
-          <h1>Free Passport Photo Maker</h1>
-          <p>Biometric photos for 12 countries · 100% free · nothing uploaded</p>
+          <h1>{{h1}}</h1>
+          <p>{{t:ui.subtitle}}</p>
         </div>
       </div>
-      <div id="modelStatus" class="status-chip loading">
+      <div id="modelStatus" class="status-chip idle" role="status">
         <span class="spinner" aria-hidden="true"></span>
-        <span id="modelStatusText">Loading AI models…</span>
+        <span id="modelStatusText">{{t:ui.chipIdle}}</span>
       </div>
     </header>
 
-    <!-- Intro (visible, crawlable) + popup buttons -->
+    <!-- Intro (visible, crawlable) + jump links -->
     <div class="seo-intro">
-      <p>
-        Generate a compliant biometric passport photo in seconds, completely free! No account and no upload needed.
-        The tool detects your face, removes the background, crops to the exact biometric frame and checks every
-        requirement. Everything runs locally in your browser. <strong class="privacy-note">Your photo is never sent to any server.</strong>
-      </p>
+      <p>{{t:ui.intro}} <strong class="privacy-note">{{t:ui.privacy}}</strong></p>
       <div class="info-links">
-        <button type="button" class="btn" data-dialog="tipsDialog">📷 How to take a good photo</button>
-        <button type="button" class="btn ghost" data-dialog="countriesDialog">🌍 Supported countries &amp; sizes</button>
+        <a class="btn" href="#tips">{{t:ui.btnTips}}</a>
+        <a class="btn ghost" href="#countries">{{t:ui.btnCountries}}</a>
       </div>
     </div>
+    <noscript><p class="env-note">{{t:ui.noscript}}</p></noscript>
 
     <!-- ================= Upload ================= -->
     <section id="uploadSection" class="card upload-card">
       <!-- Blocks the tool (not the page) while the AI models download -->
-      <div id="loadingOverlay" class="loading-overlay" role="status" aria-live="polite">
+      <div id="loadingOverlay" class="loading-overlay hidden" role="status" aria-live="polite">
         <div class="loading-box">
           <div id="loadingSpinner" class="big-spinner" aria-hidden="true"></div>
-          <h2 id="loadingTitle">Loading AI models…</h2>
-          <p id="loadingDetail" class="loading-detail">Starting…</p>
+          <p id="loadingTitle" class="loading-title">{{t:ui.loadTitle}}</p>
+          <p id="loadingDetail" class="loading-detail">{{t:ui.loadStart}}</p>
           <div class="progress-track"><div id="loadingBar" class="progress-fill"></div></div>
-          <p class="loading-note">The first visit downloads about 50&nbsp;MB. After that the models are cached and the tool works offline. Your photos never leave this device.</p>
+          <p class="loading-note">{{t:ui.loadNote}}</p>
           <div class="loading-actions">
-            <button id="loadingSkip" class="btn hidden" type="button">Continue without background removal</button>
-            <button id="loadingReload" class="btn primary hidden" type="button">Reload page</button>
+            <button id="loadingSkip" class="btn hidden" type="button">{{t:ui.loadSkip}}</button>
+            <button id="loadingReload" class="btn primary hidden" type="button">{{t:ui.loadReload}}</button>
           </div>
         </div>
       </div>
 
       <!-- Country picker -->
       <div class="country-block">
-        <label class="country-label" for="countrySelect">Photo spec (country)</label>
-        <select id="countrySelect" class="country-select" aria-label="Choose the country's photo specification"></select>
+        <label class="country-label" for="countrySelect">{{t:ui.countryLabel}}</label>
+        <select id="countrySelect" class="country-select"></select>
         <div id="countryInfo" class="country-info"></div>
       </div>
 
-      <div id="dropZone" class="dropzone" tabindex="0" role="button"
-           aria-label="Upload a photo: drag and drop or click to browse">
+      <div id="dropZone" class="dropzone" tabindex="0" role="button">
         <svg class="dz-icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 16V4m0 0l-4 4m4-4l4 4" />
           <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
         </svg>
-        <p class="dz-title">Drop a photo here</p>
-        <p class="dz-hint">or <span class="link">click to browse</span> — JPEG / PNG, a clear frontal face works best</p>
-        <p class="dz-note">A DSLR portrait with a plain background gives the best result. Files are never uploaded anywhere.</p>
+        <p class="dz-title">{{t:ui.dzTitle}}</p>
+        <p class="dz-hint">{{html:dzHint}}</p>
+        <p class="dz-note">{{t:ui.dzNote}}</p>
         <input type="file" id="fileInput" accept="image/*" hidden />
       </div>
       <p id="envNote" class="env-note hidden" role="status"></p>
@@ -166,26 +121,26 @@
 
     <!-- ================= Processing ================= -->
     <section id="processingSection" class="card hidden">
-      <h2>Processing</h2>
+      <p class="section-label">{{t:ui.processing}}</p>
       <ol class="steps" id="stepsList">
         <li class="step" data-step="1">
           <span class="step-icon"><span class="step-num">1</span></span>
-          <span class="step-label">Detecting face</span>
+          <span class="step-label">{{t:ui.step1}}</span>
           <span class="step-state"></span>
         </li>
         <li class="step" data-step="2">
           <span class="step-icon"><span class="step-num">2</span></span>
-          <span class="step-label">Removing background</span>
+          <span class="step-label">{{t:ui.step2}}</span>
           <span class="step-state"></span>
         </li>
         <li class="step" data-step="3">
           <span class="step-icon"><span class="step-num">3</span></span>
-          <span class="step-label">Cropping and framing</span>
+          <span class="step-label">{{t:ui.step3}}</span>
           <span class="step-state"></span>
         </li>
         <li class="step" data-step="4">
           <span class="step-icon"><span class="step-num">4</span></span>
-          <span class="step-label">Validating</span>
+          <span class="step-label">{{t:ui.step4}}</span>
           <span class="step-state"></span>
         </li>
       </ol>
@@ -197,158 +152,54 @@
     <section id="resultSection" class="hidden">
       <div class="result-toolbar">
         <p id="resultSummary" class="result-summary"></p>
-        <button id="newPhotoBtn" class="btn" type="button">✕ Clear &amp; add new photo</button>
+        <button id="newPhotoBtn" class="btn" type="button">{{t:ui.btnNewPhoto}}</button>
       </div>
       <div class="result-grid">
-
         <div class="card image-card">
-          <h2>Original</h2>
+          <p class="section-label">{{t:ui.original}}</p>
           <div class="image-frame orig">
-            <img id="originalPreview" alt="Original uploaded photo" />
+            <img id="originalPreview" alt="{{t:ui.originalAlt}}" />
           </div>
           <p id="originalMeta" class="image-meta"></p>
         </div>
-
         <div class="card image-card">
-          <h2>Passport photo <span id="sizeTag" class="tag">—</span></h2>
+          <p class="section-label">{{t:ui.resultTitle}} <span id="sizeTag" class="tag">—</span></p>
           <div class="image-frame result">
             <canvas id="resultCanvas" width="827" height="1063"></canvas>
           </div>
           <p id="resultMeta" class="image-meta"></p>
           <div class="button-row">
-            <button id="downloadBtn" class="btn primary" type="button" disabled>Download photo</button>
-            <button id="sheetBtn" class="btn" type="button" disabled>Print sheet</button>
-            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>Show measurements</button>
+            <button id="downloadBtn" class="btn primary" type="button" disabled>{{t:ui.btnDownload}}</button>
+            <button id="sheetBtn" class="btn" type="button" disabled>{{t:ui.btnSheet}}</button>
+            <button id="annotateBtn" class="btn ghost" type="button" aria-pressed="false" disabled>{{t:ui.btnShowMeas}}</button>
           </div>
         </div>
-
       </div>
 
       <!-- Validation report -->
       <div class="card report-card">
-        <h2>Validation report</h2>
-        <p class="report-sub">Every requirement of the selected country's passport photo spec, measured on the generated image. Head height is measured from the top of the hair; some authorities measure to the crown of the head, so if you have a lot of hair, check the result against your country's rules.</p>
+        <p class="section-label">{{t:ui.reportTitle}}</p>
+        <p class="report-sub">{{t:ui.reportSub}}</p>
         <ul id="checksList" class="checks"></ul>
         <p id="verdict" class="verdict"></p>
       </div>
     </section>
 
+    <!-- ================= Visible content (requirements, how it works, tips, FAQ, other countries) ================= -->
+{{html:sections}}
+
     <footer class="site-footer">
       <p>
-        <strong>Free passport photo tool</strong> — runs 100% in your browser, no server, no uploads, no account required.
-        Face detection: <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
-        Background removal: <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
-        Output at 600 DPI, max 2.5 MB · meets ICAO Doc 9303 biometric standards ·
-        <a href="https://github.com/mohsenie/EU-ICAO_Biometric_Passport_Photo_Validator/tree/source" rel="noopener">Source code (AGPL-3.0)</a>
+        <strong>{{t:ui.footerLead}}</strong> — {{t:ui.footerRest}}
+        {{t:ui.footerFace}} <a href="https://developers.google.com/mediapipe" rel="noopener">MediaPipe</a> ·
+        {{t:ui.footerBg}} <a href="https://img.ly/showcases/cesdk/background-removal/web" rel="noopener">IMGly</a> ·
+        {{t:ui.footerOut}} ·
+        <a href="{{sourceUrl}}" rel="noopener">{{t:ui.footerSource}}</a>
       </p>
     </footer>
-
   </div>
 
-  <!-- ================= Popups ================= -->
-  <dialog id="tipsDialog" class="modal" aria-labelledby="tipsTitle">
-    <form method="dialog" class="modal-head">
-      <h2 id="tipsTitle">How to take a good passport photo</h2>
-      <button class="modal-close" aria-label="Close">×</button>
-    </form>
-    <div class="modal-body">
-      <p class="modal-lead">A good source photo makes everything easier. Phone or DSLR both work — what matters is light, distance and a plain wall.</p>
-
-      <svg class="setup-diagram" viewBox="0 0 360 230" role="img"
-           aria-label="Top-down setup: plain wall behind you, you standing 0.5 to 1 metre in front of it, camera 1.5 to 2 metres away at eye height, soft window light behind the camera">
-        <rect x="20" y="10" width="320" height="14" rx="3" fill="#dde5f5"/>
-        <text x="180" y="21" text-anchor="middle" font-size="10" fill="#5b6478">plain, light wall</text>
-        <circle cx="180" cy="95" r="16" fill="#1d4ed8"/>
-        <text x="180" y="99" text-anchor="middle" font-size="10" fill="#fff">you</text>
-        <path d="M262 24 V80" stroke="#8b93a7" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
-        <text x="270" y="56" font-size="10" fill="#5b6478">0.5–1 m</text>
-        <rect x="165" y="190" width="30" height="20" rx="4" fill="#14213d"/>
-        <circle cx="180" cy="200" r="5" fill="#8b93a7"/>
-        <text x="180" y="224" text-anchor="middle" font-size="10" fill="#5b6478">camera at eye height</text>
-        <path d="M262 112 V190" stroke="#8b93a7" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
-        <text x="270" y="154" font-size="10" fill="#5b6478">1.5–2 m</text>
-        <rect x="40" y="176" width="46" height="34" rx="4" fill="#fde68a" stroke="#f59e0b"/>
-        <text x="63" y="197" text-anchor="middle" font-size="9" fill="#92400e">window /</text>
-        <text x="63" y="207" text-anchor="middle" font-size="9" fill="#92400e">soft light</text>
-        <path d="M90 180 L162 112" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
-        <defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="#8b93a7"/></marker></defs>
-      </svg>
-
-      <div class="tips-grid">
-        <div>
-          <h3 class="tips-do">Do</h3>
-          <ul class="tip-list do">
-            <li><strong>Face the camera straight on,</strong> head level, looking into the lens.</li>
-            <li><strong>Neutral expression:</strong> mouth closed, eyes open and clearly visible.</li>
-            <li><strong>Even, soft light from the front.</strong> Face a window, or use two lamps either side of the camera.</li>
-            <li><strong>Plain, light, uniform wall</strong> behind you. The tool replaces the background, so a clean wall just makes the cut-out sharper.</li>
-            <li><strong>Stand 0.5–1 m away from the wall</strong> so your shadow doesn't land on it.</li>
-            <li><strong>Camera at eye height, 1.5–2 m away,</strong> then zoom in. Avoid the wide-angle lens, which distorts the face.</li>
-            <li><strong>Leave space around your head and shoulders</strong> so there is room to crop. Don't crop it yourself.</li>
-            <li><strong>Use the full-resolution original.</strong> Aim for a head at least ~900 px tall.</li>
-            <li><strong>Hair off your face</strong> — eyebrows and eyes fully visible.</li>
-            <li><strong>Wear everyday clothes</strong> that contrast with the wall and are not the same colour as your skin.</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="tips-avoid">Avoid</h3>
-          <ul class="tip-list avoid">
-            <li>Flash straight on the face: glare, shiny skin, red-eye.</li>
-            <li>Light from one side or from behind (window behind you).</li>
-            <li>Shadows on the face, or a shadow of your head on the wall.</li>
-            <li>Patterned, dark or textured backgrounds, and walls close to your skin tone.</li>
-            <li>Tilted head, chin up or down, or looking away.</li>
-            <li>Smiling, frowning or an open mouth.</li>
-            <li>Selfie mode at arm's length, beauty filters or any retouching.</li>
-            <li>Hats and head coverings, unless worn for religious or medical reasons.</li>
-            <li>Glasses with glare or reflections, or tinted lenses. Many countries ask for none, so check your country's rules.</li>
-            <li>An old photo — it normally has to be taken within the last 6 months.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="modal-note">The validation report shows what to fix if a check fails. Photo-quality factors such as glare or shadows are best judged by eye, so look at the result before you print it.</p>
-    </div>
-  </dialog>
-
-  <dialog id="countriesDialog" class="modal" aria-labelledby="countriesTitle">
-    <form method="dialog" class="modal-head">
-      <h2 id="countriesTitle">Supported countries and photo sizes</h2>
-      <button class="modal-close" aria-label="Close">×</button>
-    </form>
-    <div class="modal-body">
-      <ul class="seo-country-list">
-        <li>🇪🇺 EU / Schengen — 35×45 mm, white background (Germany, France, Netherlands, Italy, Spain and all Schengen states)</li>
-        <li>🇵🇱 Poland — 35×45 mm, white background</li>
-        <li>🇬🇧 United Kingdom — 35×45 mm, light grey background</li>
-        <li>🇺🇸 United States — 2×2 inch (51×51 mm), white background</li>
-        <li>🇨🇦 Canada — 50×70 mm, white background</li>
-        <li>🇩🇪 Germany — 35×45 mm, light grey background</li>
-        <li>🇫🇷 France — 35×45 mm, light grey background</li>
-        <li>🇦🇺 Australia — 35×45 mm, white or light grey background</li>
-        <li>🇯🇵 Japan — 35×45 mm, white background</li>
-        <li>🇨🇳 China — 33×48 mm, white background</li>
-        <li>🇮🇳 India — 51×51 mm, white background</li>
-        <li>🇳🇱 Netherlands — 35×45 mm, white background</li>
-      </ul>
-      <p class="modal-note">Most are based on ICAO Doc 9303 biometric standards. Always confirm the current rules with your passport office before you print.</p>
-    </div>
-  </dialog>
-
-  <!-- Libraries via CDN (no build step) -->
-  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/vision_bundle.js"></script>
-
-  <!-- Import map: the IMGly background remover dynamically imports the bare
-       specifier "onnxruntime-web"; resolve it to the self-contained CDN
-       ESM bundles (wasm inlined, so no extra file fetches). -->
-  <script type="importmap">
-  {
-    "imports": {
-      "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs",
-      "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.webgpu.bundle.min.mjs"
-    }
-  }
-  </script>
-
-  <script type="module" src="js/app.js"></script>
+  <script type="application/json" id="i18n-data">{{html:i18nJson}}</script>
+  <script type="module" src="{{prefix}}js/app.min.js"></script>
 </body>
 </html>

@@ -38,51 +38,38 @@ mkdir -p dist/js dist/css dist/assets
 # ---------------------------------------------------------------------------
 # 3. Minify + obfuscate JS modules
 # ---------------------------------------------------------------------------
-terser src/js/passport.js   --compress --mangle --module -o dist/js/passport.min.js
-terser src/js/countries.js --compress --mangle --module -o dist/js/countries.min.js
-terser src/js/app.js       --compress --mangle --module -o dist/js/app.min.js
-terser src/js/annotate.js  --compress --mangle --module -o dist/js/annotate.min.js
-terser src/js/sheet.js     --compress --mangle --module -o dist/js/sheet.min.js
+for m in passport countries app annotate sheet i18n; do
+  terser "src/js/${m}.js" --compress --mangle --module -o "dist/js/${m}.min.js"
+done
 # Service worker stays at the site root (its scope) and keeps its name
 terser src/coi-sw.js --compress --mangle -o dist/coi-sw.js
-
 # Rewrite the intra-module import specifiers to the .min.js filenames
 # (terser keeps the original specifier strings verbatim).
 for f in dist/js/*.min.js; do
-  sed -i 's#\./\(passport\|countries\|annotate\|sheet\|app\)\.js#./\1.min.js#g' "$f"
+  sed -i 's#\./\(passport\|countries\|annotate\|sheet\|app\|i18n\)\.js#./\1.min.js#g' "$f"
 done
-
 # ---------------------------------------------------------------------------
 # 4. Minify CSS
 # ---------------------------------------------------------------------------
 "${CLEANCSS}" -o dist/css/style.min.css src/css/style.css
-
 # ---------------------------------------------------------------------------
-# 5. index.html with minified references
+# 5. Pages: one static page per country, in the country's language, plus a
+#    sitemap with hreflang alternates (see tools/build-pages.mjs)
 # ---------------------------------------------------------------------------
-sed -e 's#js/passport\.js#js/passport.min.js#g' \
-    -e 's#js/countries\.js#js/countries.min.js#g' \
-    -e 's#js/app\.js#js/app.min.js#g' \
-    -e 's#js/annotate\.js#js/annotate.min.js#g' \
-    -e 's#js/sheet\.js#js/sheet.min.js#g' \
-    -e 's#css/style\.css#css/style.min.css#g' \
-    src/index.html > dist/index.html
-
+node tools/check-i18n.mjs
+node tools/build-pages.mjs
 # ---------------------------------------------------------------------------
-# 6. Face landmark model
+# 6. Static files and the face landmark model
 # ---------------------------------------------------------------------------
 cp assets/face_landmarker.task dist/assets/face_landmarker.task
-cp src/robots.txt src/sitemap.xml src/og-image.png dist/
+cp src/robots.txt src/og-image.png dist/
 cp deploy/README.md dist/README.md
-# stamp the sitemap with the build date
-sed -i "s#</loc>#</loc>\n    <lastmod>$(date +%F)</lastmod>#" dist/sitemap.xml
 # Search-engine ownership files (Google: google*.html, Bing: BingSiteAuth.xml) —
 # drop them into src/ and they are copied to the site root automatically.
 for f in src/google*.html src/BingSiteAuth.xml; do
   [ -e "$f" ] && cp "$f" dist/ && echo "Copied verification file: $f"
 done
 touch dist/.nojekyll
-
 # ---------------------------------------------------------------------------
 # 7. Size summary
 # ---------------------------------------------------------------------------
@@ -90,8 +77,9 @@ echo
 echo "Build OK — dist/ contents:"
 du -b dist/index.html dist/css/style.min.css \
       dist/js/passport.min.js dist/js/countries.min.js dist/js/app.min.js \
-      dist/js/annotate.min.js dist/js/sheet.min.js \
+      dist/js/annotate.min.js dist/js/sheet.min.js dist/js/i18n.min.js \
       dist/assets/face_landmarker.task 2>/dev/null \
   | awk '{ printf "  %8.1f KiB  %s\n", $1/1024, $2 }'
+echo "  pages: $(find dist -name index.html | wc -l)"
 echo
 echo "Total dist size: $(du -sh dist | cut -f1)"

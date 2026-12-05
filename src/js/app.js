@@ -27,6 +27,12 @@ import {
 import { COUNTRIES, POPULAR_CODES, findByCode } from './countries.js';
 import { drawAnnotation } from './annotate.js';
 import { sheetToJpeg } from './sheet.js';
+import { t, appendWithNode } from './i18n.js';
+
+// Translated country name / note, falling back to the English data.
+const tOr = (key, fallback) => { const s = t(key); return s === key ? fallback : s; };
+const cName = (c) => tOr(`c.${c.code}.name`, c.name);
+const cNote = (c) => tOr(`c.${c.code}.note`, c.note);
 
 // ---------------------------------------------------------------------------
 // DOM shortcuts
@@ -63,7 +69,7 @@ const els = {
 
 // Mutable app state for the last successful run
 const state = {
-  country: findByCode('EU'),  // default: EU / Schengen spec
+  country: findByCode(document.documentElement.dataset.country || 'EU'),  // page's own country; EU = generic
   spec: null,
   resultCanvas: null,   // clean output canvas (source of truth)
   resultBlob: null,      // final JPEG
@@ -82,16 +88,16 @@ function buildCountrySelect() {
   const opt = (c) => {
     const o = document.createElement('option');
     o.value = c.code;
-    o.textContent = `${c.flag}  ${c.name}`;
+    o.textContent = `${c.flag}  ${cName(c)}`;
     return o;
   };
 
   const g1 = document.createElement('optgroup');
-  g1.label = 'Popular';
+  g1.label = t('ui.groupPopular');
   popular.forEach((c) => g1.append(opt(c)));
 
   const g2 = document.createElement('optgroup');
-  g2.label = 'More countries';
+  g2.label = t('ui.groupMore');
   more.forEach((c) => g2.append(opt(c)));
 
   els.countrySelect.append(g1, g2);
@@ -121,7 +127,7 @@ function startNewPhoto() {
   els.verdict.textContent = '';
   els.verdict.className = 'verdict';
   els.annotateBtn.setAttribute('aria-pressed', 'false');
-  els.annotateBtn.textContent = 'Show measurements';
+  els.annotateBtn.textContent = t('ui.btnShowMeas');
   els.resultCanvas.getContext('2d').clearRect(0, 0, els.resultCanvas.width, els.resultCanvas.height);
   hideError();
   resetSteps();
@@ -164,60 +170,65 @@ function renderCountryInfo() {
 
   const name = document.createElement('span');
   name.className = 'ci-name';
-  name.textContent = c.name;
+  name.textContent = cName(c);
 
   const dims = document.createElement('span');
   dims.className = 'ci-dims';
-  dims.textContent = `${c.widthMm} × ${c.heightMm} mm · head ` +
-    (c.headMinMm != null
-      ? `${c.headMinMm}–${c.headMaxMm} mm`
-      : `${Math.round(c.headMinFrac * 100)}–${Math.round(c.headMaxFrac * 100)}% of height`);
+  dims.textContent = t('ui.infoDims', {
+    w: c.widthMm, h: c.heightMm,
+    head: c.headMinMm != null
+      ? t('ui.headMm', { min: c.headMinMm, max: c.headMaxMm })
+      : t('ui.headPct', { min: Math.round(c.headMinFrac * 100), max: Math.round(c.headMaxFrac * 100) }),
+  });
 
   const swatchWrap = document.createElement('span');
   swatchWrap.className = 'ci-swatch-wrap';
   const swatch = document.createElement('span');
   swatch.className = 'ci-swatch';
   swatch.style.background = c.bgHex;
-  swatch.title = `Background ${c.bgHex}`;
+  swatch.title = t('ui.bgLabel', { hex: c.bgHex });
   const swatchLabel = document.createElement('span');
   swatchLabel.className = 'ci-swatch-label';
-  swatchLabel.textContent = `bg ${c.bgHex}`;
+  swatchLabel.textContent = t('ui.bgLabel', { hex: c.bgHex });
   swatchWrap.append(swatch, swatchLabel);
 
   const note = document.createElement('span');
   note.className = 'ci-note';
-  note.textContent = c.note;
+  note.textContent = cNote(c);
 
   const src = document.createElement('span');
   src.className = 'ci-source';
   if (c.generic) {
     src.classList.add('unverified');
-    src.append('ℹ Generic ICAO-style profile, not an official EU rule — if your country is listed, choose it instead.');
+    src.append(t('ui.srcGeneric'));
   } else if (c.source && c.source.verified) {
-    src.append('✓ Checked against ', sourceLink(c.source), ` (${c.source.checked})`);
+    appendWithNode(src, t('ui.srcChecked', { date: c.source.checked, link: '{link}' }), sourceLink(c.source));
   } else if (c.source) {
     src.classList.add('unverified');
-    src.append('⚠ Head size not verified — check the ', sourceLink(c.source, 'official requirements'), '.');
+    appendWithNode(src, t('ui.srcUnverified', { link: '{link}' }), sourceLink(c.source, t('ui.srcOfficial')));
   } else {
     src.classList.add('unverified');
-    src.append('⚠ Not yet checked against an official source — confirm with your passport office.');
+    src.append(t('ui.srcNone'));
   }
   els.countryInfo.append(flag, name, dims, swatchWrap, note, src);
 
   // Size tag in the result card header
   if (els.sizeTag) {
-    els.sizeTag.textContent =
-      `${spec.OUT_W} × ${spec.OUT_H} px · ${c.widthMm} × ${c.heightMm} mm`;
+    els.sizeTag.textContent = t('ui.sizeTag', { pw: spec.OUT_W, ph: spec.OUT_H, w: c.widthMm, h: c.heightMm });
   }
 }
 
 // ---------------------------------------------------------------------------
 // Startup: preload models, wire events
 // ---------------------------------------------------------------------------
-// Models load in the BACKGROUND: the page is usable immediately and the header
-// chip shows progress. The blocking overlay appears only if the user drops a
-// photo before the models are ready (see waitForModels()).
+// Models load on INTENT, not on page load: downloading ~50 MB and compiling
+// WebAssembly the moment the page opens blocks the main thread and wastes
+// bandwidth for people who only read the page. Loading starts at the first
+// touch, click, key press, focus or drag inside the tool, which overlaps with
+// the file picker opening. If a photo arrives before the models are ready, the
+// card shows a progress overlay (see waitForModels()).
 const models = {
+  started: false,
   face: 'loading',    // 'loading' | 'ready' | 'failed'
   settled: false,     // true once loading finished (success, fallback or failure)
   skipped: false,     // user chose to continue without background removal
@@ -235,15 +246,23 @@ function init() {
   buildCountrySelect();
   renderCountryInfo();
   wireUploadEvents();
-  wireDialogs();
   els.newPhotoBtn.addEventListener('click', startNewPhoto);
   $('loadingSkip')?.addEventListener('click', () => resolveSkip());
   $('loadingReload')?.addEventListener('click', () => location.reload());
   wireActionButtons();
 
-  showLoadingOverlay();
-  setLoading('Loading face model…', 3);
-  setStatus('loading', 'Loading face model…');
+  setStatus('idle', t('ui.chipIdle'));
+  for (const type of ['pointerdown', 'keydown', 'focusin', 'dragenter', 'touchstart']) {
+    els.uploadSection.addEventListener(type, startModels, { passive: true });
+  }
+}
+
+/** Begin downloading the models (once). */
+function startModels() {
+  if (models.started) return;
+  models.started = true;
+  setLoading(t('ui.loadFace'), 3);
+  setStatus('loading', t('ui.chipLoadingFace'));
   loadModels();               // intentionally not awaited
 }
 
@@ -252,15 +271,14 @@ async function loadModels() {
   try {
     await getFaceLandmarker();
     models.face = 'ready';
-    setStatus('loading', 'Face model ready · loading background remover…');
-    setLoading('Face model ready. Loading background remover…', 10);
+    setStatus('loading', t('ui.chipFaceReady'));
+    setLoading(t('ui.loadFaceReady'), 10);
   } catch (err) {
     console.error('Face landmarker load failed:', err);
     models.face = 'failed';
     models.settled = true;
-    setStatus('error', 'Face model failed to load — check your connection and reload');
-    showLoadingError('Could not load the face model',
-      'Check your internet connection and reload the page. Nothing can be processed without it.');
+    setStatus('error', t('ui.chipFaceFail'));
+    showLoadingError(t('ui.loadFaceErrTitle'), t('ui.loadFaceErr'));
     resolveSettled();
     return;
   }
@@ -284,20 +302,20 @@ async function loadModels() {
     if (total > 0) {
       const pct = Math.round((current / total) * 100);
       best = Math.max(best, 10 + Math.round(pct * 0.9));
-      setStatus('loading', `Loading background remover… ${pct}%`);
-      setLoading(`Downloading background remover… ${pct}%`, best);
+      setStatus('loading', t('ui.chipLoadingBg', { pct }));
+      setLoading(t('ui.loadBg', { pct }), best);
     }
   });
   try {
     await Promise.race([preload, stalled]);
-    setStatus('ready', 'All models ready · photo stays on your device');
+    setStatus('ready', t('ui.chipAllReady'));
   } catch (err) {
     console.warn('Background removal unavailable:', err.message);
-    setStatus('ready', 'Ready · background removal unavailable (hair top estimated)');
+    setStatus('ready', t('ui.chipNoBg'));
     showEnvNote();
     // If the download was merely slow and completes later, recover.
     preload.then(() => {
-      setStatus('ready', 'All models ready · photo stays on your device');
+      setStatus('ready', t('ui.chipAllReady'));
       els.envNote.classList.add('hidden');
     }).catch(() => {});
   } finally {
@@ -316,6 +334,7 @@ async function loadModels() {
  * removal). Throws if the face model could not be loaded.
  */
 async function waitForModels() {
+  startModels();   // no-op if loading already started
   if (!models.settled && !models.skipped) {
     showLoadingOverlay();
     try {
@@ -328,16 +347,13 @@ async function waitForModels() {
     }
   }
   if (models.face === 'failed') {
-    throw new Error('The face detection model could not be loaded. Check your internet connection and reload the page.');
+    throw new Error(t('ui.errFaceModel'));
   }
 }
 
 /** Shown only when background removal really is unavailable — never in the static HTML. */
 function showEnvNote() {
-  els.envNote.textContent =
-    'Background removal is not available in this browser right now, so the hair top is ' +
-    'estimated from your face. The photo is still cropped and validated, but please check ' +
-    'the background yourself.';
+  els.envNote.textContent = t('ui.envNote');
   els.envNote.classList.remove('hidden');
 }
 
@@ -419,7 +435,7 @@ function wireActionButtons() {
     if (state.annotated) {
       state.annotated = false;
       els.annotateBtn.setAttribute('aria-pressed', 'false');
-      els.annotateBtn.textContent = 'Show measurements';
+      els.annotateBtn.textContent = t('ui.btnShowMeas');
       renderResult();
     }
     downloadBlob(state.resultBlob, 'passport_photo.jpg');
@@ -434,7 +450,7 @@ function wireActionButtons() {
       downloadBlob(blob, 'passport_sheet.jpg');
       void count;
     } catch (err) {
-      showError(`Could not build the print sheet: ${err.message}`);
+      showError(t('ui.errSheet', { msg: err.message }));
     } finally {
       els.sheetBtn.disabled = false;
       state.busy = false;
@@ -444,7 +460,7 @@ function wireActionButtons() {
   els.annotateBtn.addEventListener('click', () => {
     state.annotated = !state.annotated;
     els.annotateBtn.setAttribute('aria-pressed', String(state.annotated));
-    els.annotateBtn.textContent = state.annotated ? 'Hide measurements' : 'Show measurements';
+    els.annotateBtn.textContent = state.annotated ? t('ui.btnHideMeas') : t('ui.btnShowMeas');
     renderResult();
   });
 }
@@ -466,7 +482,7 @@ function downloadBlob(blob, filename) {
 async function handleFile(file) {
   if (state.busy) return;
   if (!file.type.startsWith('image/') && !/\.(heic|heif)$/i.test(file.name || '')) {
-    showError('That file is not an image. Please drop a JPEG or PNG photo.');
+    showError(t('ui.errNotImage'));
     return;
   }
 
@@ -483,7 +499,7 @@ async function handleFile(file) {
     await processFile(file);
     succeeded = true;
   } catch (err) {
-    showError(err.message || 'Unexpected error while processing the photo.');
+    showError(err.message || t('ui.errUnexpected'));
     // Mark the active step as failed so the user sees where it stopped
     const active = els.steps.find((s) => s.classList.contains('active'));
     if (active) active.className = 'step error';
@@ -502,10 +518,7 @@ const MAX_PIXELS = 16_000_000;
 function unreadableImageMessage(file) {
   const name = (file.name || '').toLowerCase();
   const heic = /heic|heif/.test(file.type || '') || /\.(heic|heif)$/.test(name);
-  return heic
-    ? 'This browser cannot open HEIC/HEIF photos (the iPhone default). Save or share the photo as JPEG ' +
-      '(iPhone: Settings → Camera → Formats → Most Compatible), or open this page in Safari.'
-    : 'This image could not be read. Please try a JPEG or PNG photo.';
+  return heic ? t('ui.errHeic') : t('ui.errUnreadable');
 }
 
 async function processFile(file) {
@@ -534,8 +547,8 @@ async function processFile(file) {
   state.previewUrl = URL.createObjectURL(file);
   els.originalPreview.src = state.previewUrl;
   els.originalMeta.textContent =
-    `Source: ${origW} × ${origH} px · ${(file.size / 1048576).toFixed(1)} MB · ${file.type || 'image'}` +
-    (scale < 1 ? ` · scaled to ${W} × ${H} px for processing` : '');
+    t('ui.originalMeta', { w: origW, h: origH, mb: (file.size / 1048576).toFixed(1), type: file.type || 'image' }) +
+    (scale < 1 ? t('ui.scaledNote', { w: W, h: H }) : '');
 
   // Full-resolution canvas for MediaPipe (it accepts ImageBitmap too, but a
   // canvas is the most portable image source across browsers)
@@ -550,7 +563,7 @@ async function processFile(file) {
   let bgInput = file;
   if (scale < 1) {
     bgInput = await new Promise((resolve, reject) =>
-      srcCanvas.toBlob((b) => (b ? resolve(b) : reject(new Error('Could not prepare the photo'))), 'image/jpeg', 0.95));
+      srcCanvas.toBlob((b) => (b ? resolve(b) : reject(new Error(t('ui.errPrepare')))), 'image/jpeg', 0.95));
   }
 
   // ---- Step 1: face detection -------------------------------------------
@@ -626,8 +639,7 @@ async function processFile(file) {
   els.resultCanvas.width = spec.OUT_W;
   els.resultCanvas.height = spec.OUT_H;
   els.resultCanvas.style.aspectRatio = `${spec.OUT_W} / ${spec.OUT_H}`;
-  els.sizeTag.textContent =
-    `${spec.OUT_W} × ${spec.OUT_H} px · ${country.widthMm} × ${country.heightMm} mm`;
+  els.sizeTag.textContent = t('ui.sizeTag', { pw: spec.OUT_W, ph: spec.OUT_H, w: country.widthMm, h: country.heightMm });
 
   // Validate on the clean canvas (before any annotation is ever drawn on it).
   // Pass a fresh copy so getImageData cannot race with any future drawImage.
@@ -642,24 +654,24 @@ async function processFile(file) {
   // ---- Render -------------------------------------------------------------
   state.annotated = false;
   els.annotateBtn.setAttribute('aria-pressed', 'false');
-  els.annotateBtn.textContent = 'Show measurements';
+  els.annotateBtn.textContent = t('ui.btnShowMeas');
   els.annotateBtn.disabled = false;
   els.downloadBtn.disabled = false;
   els.sheetBtn.disabled = false;
   renderResult();
   renderChecks(report, country);
-  els.resultMeta.textContent =
-    `${spec.OUT_W} × ${spec.OUT_H} px · ${(blob.size / 1048576).toFixed(2)} MB JPEG ` +
-    `(q${quality.toFixed(2)}) · head height ${report.headHmm.toFixed(1)} mm · ` +
-    `hair top from ${bgRemoved ? 'AI mask' : 'estimate'}`;
+  els.resultMeta.textContent = t('ui.resultMeta', {
+    pw: spec.OUT_W, ph: spec.OUT_H, mb: (blob.size / 1048576).toFixed(2), q: quality.toFixed(2),
+    mm: report.headHmm.toFixed(1), src: bgRemoved ? t('ui.hairSrcMask') : t('ui.hairSrcEstimate'),
+  });
 
   els.resultSection.classList.remove('hidden');
   els.processingSection.classList.add('hidden');
   els.resultSummary.innerHTML = '';
   els.resultSummary.append(
-    `${state.country.flag} ${state.country.name}`,
+    `${state.country.flag} ${cName(state.country)}`,
     Object.assign(document.createElement('span'),
-      { textContent: ` · ${spec.OUT_W_MM} × ${spec.OUT_H_MM} mm` }),
+      { textContent: t('ui.resultSummarySize', { w: spec.OUT_W_MM, h: spec.OUT_H_MM }) }),
   );
   els.uploadSection.classList.add('hidden');
 }
@@ -705,8 +717,8 @@ function renderChecks(report, country) {
 
   els.verdict.className = `verdict ${report.allPass ? 'pass' : 'fail'}`;
   els.verdict.textContent = report.allPass
-    ? `✓ All checks passed — the photo meets the ${country.name} passport photo spec.`
-    : `✗ ${report.checks.filter((c) => !c.pass).length} check(s) failed — see the list above.`;
+    ? t('ui.verdictPass', { country: cName(country) })
+    : t('ui.verdictFail', { n: report.checks.filter((c) => !c.pass).length });
 }
 
 // ---------------------------------------------------------------------------
@@ -736,17 +748,3 @@ function hideError() {
   els.errorBox.classList.add('hidden');
 }
 
-// ---------------------------------------------------------------------------
-// Info popups (native <dialog>): open via [data-dialog], close on backdrop click
-// ---------------------------------------------------------------------------
-function wireDialogs() {
-  document.querySelectorAll('[data-dialog]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const dlg = document.getElementById(btn.dataset.dialog);
-      if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
-    });
-  });
-  document.querySelectorAll('dialog.modal').forEach((dlg) => {
-    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
-  });
-}

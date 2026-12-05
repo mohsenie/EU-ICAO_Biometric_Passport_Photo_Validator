@@ -15,6 +15,7 @@ Drop in a photo from a DSLR or phone, pick your country, and the tool detects yo
 - **Validation report:** every requirement measured on the generated image with a clear pass/fail.
 - **Print sheet:** several copies on a 10 × 15 cm sheet at 300 DPI, ready for a photo lab.
 - **Measurement overlay:** show the head, eye line and chin guides on your result.
+- **Multilingual:** a dedicated page per country in its own language (English, Polish, German, French, Dutch, Japanese, Chinese). Translations are machine-assisted; corrections welcome.
 - **Private and offline-capable:** models are downloaded once, cached by your browser, and run locally.
 
 ## Supported countries and photo sizes

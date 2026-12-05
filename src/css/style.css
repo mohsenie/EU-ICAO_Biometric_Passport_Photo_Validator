@@ -185,7 +185,7 @@ body {
 }
 .ci-swatch-label { font-variant-numeric: tabular-nums; }
 
-.ci-note { flex-basis: 100%; font-size: 0.78rem; color: #8b93a7; }
+.ci-note { flex-basis: 100%; font-size: 0.78rem; color: #667085; }
 
 /* ---------- Dropzone ---------- */
 .dropzone {
@@ -219,7 +219,7 @@ body {
 .dz-title { font-size: 1.15rem; font-weight: 700; margin: 10px 0 4px; }
 .dz-hint  { margin: 0; color: var(--ink-soft); }
 .dz-hint .link { color: var(--accent); font-weight: 600; text-decoration: underline; }
-.dz-note  { margin: 14px auto 0; max-width: 480px; font-size: 0.78rem; color: #8b93a7; }
+.dz-note  { margin: 14px auto 0; max-width: 480px; font-size: 0.78rem; color: #667085; }
 
 .env-note {
   margin: 14px 0 0;
@@ -456,7 +456,7 @@ body {
 /* ---------- Footer ---------- */
 .site-footer {
   text-align: center;
-  color: #8b93a7;
+  color: #667085;
   font-size: 0.75rem;
   padding: 6px 0 0;
 }
@@ -481,56 +481,10 @@ body {
   max-width: 820px;
 }
 .seo-intro p { margin: 0 0 10px; }
-.seo-country-list {
-  margin: 0 0 12px;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 4px 20px;
-  font-size: 0.82rem;
-}
 .site-footer a { color: inherit; }
 
 /* ---------- Info buttons + popups ---------- */
 .info-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-.modal {
-  border: none;
-  border-radius: var(--radius);
-  padding: 0;
-  width: min(720px, calc(100% - 32px));
-  max-height: 86vh;
-  color: var(--ink);
-  background: var(--surface);
-  box-shadow: var(--shadow-lg);
-}
-.modal[open] { display: flex; flex-direction: column; }
-.modal::backdrop { background: rgba(20, 33, 61, 0.5); }
-.modal-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 16px 22px;
-  border-bottom: 1px solid var(--line);
-  margin: 0;
-}
-.modal-head h2 { margin: 0; font-size: 1.1rem; }
-.modal-close {
-  font: inherit;
-  font-size: 1.5rem;
-  line-height: 1;
-  width: 36px; height: 36px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  background: #eef2fb;
-  color: var(--ink);
-  cursor: pointer;
-}
-.modal-close:hover { background: #e4eaf8; }
-.modal-body { padding: 18px 22px 22px; overflow-y: auto; }
-.modal-lead { margin: 0 0 12px; color: var(--ink-soft); }
-.modal-note { margin: 16px 0 0; font-size: 0.82rem; color: var(--ink-soft); }
 .setup-diagram { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 16px; }
 .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .tips-grid h3 { margin: 0 0 8px; font-size: 0.95rem; }
@@ -544,7 +498,6 @@ body {
 }
 .tip-list.do li::before { content: "✓"; color: var(--ok); }
 .tip-list.avoid li::before { content: "✕"; color: var(--fail); }
-.modal .seo-country-list { grid-template-columns: 1fr; gap: 8px; font-size: 0.9rem; color: var(--ink); }
 @media (max-width: 640px) { .tips-grid { grid-template-columns: 1fr; } }
 
 /* ---------- Loading overlay (blocks the upload card while models download) ---------- */
@@ -576,10 +529,9 @@ body {
   animation: spin 0.9s linear infinite;
 }
 .loading-box.error .big-spinner { display: none; }
-.loading-box.error h2 { color: var(--fail); }
-.loading-box h2 { display: block; text-align: center; margin: 0 0 6px; font-size: 1.15rem; }
+.loading-box.error .loading-title { color: var(--fail); }
 .loading-detail { margin: 0 0 14px; color: var(--ink-soft); font-size: 0.9rem; min-height: 1.4em; }
-.loading-note { margin: 14px 0 0; font-size: 0.78rem; color: #8b93a7; }
+.loading-note { margin: 14px 0 0; font-size: 0.78rem; color: #667085; }
 .loading-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .loading-actions .hidden { display: none; }
 @media (prefers-reduced-motion: reduce) { .big-spinner { animation-duration: 2.4s; } }
@@ -603,3 +555,47 @@ body {
 .ci-source { display: block; flex-basis: 100%; margin-top: 2px; font-size: 0.78rem; color: var(--ok); }
 .ci-source a { color: inherit; }
 .ci-source.unverified { color: var(--warn); }
+
+/* ---------- Status chip: idle (models load on first use) ---------- */
+.status-chip:not(.loading) .spinner { display: none; }
+.status-chip.idle { color: var(--ink-soft); }
+
+/* ---------- Links styled as buttons ---------- */
+a.btn { display: inline-block; text-decoration: none; color: var(--ink); }
+a.btn:hover { text-decoration: none; }
+
+/* ---------- Section labels (UI headings that are not page headings) ---------- */
+.section-label {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.loading-title { display: block; text-align: center; margin: 0 0 6px; font-size: 1.15rem; font-weight: 700; }
+
+/* ---------- Visible content sections ---------- */
+.content { scroll-margin-top: 12px; }
+.content h2 { display: block; margin: 0 0 12px; font-size: 1.25rem; }
+.content h3 { margin: 20px 0 8px; font-size: 1rem; }
+.content p { margin: 0 0 10px; }
+.req-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.req-table th {
+  text-align: left; width: 34%; padding: 9px 14px 9px 0; vertical-align: top;
+  color: var(--ink-soft); font-weight: 600; border-bottom: 1px solid var(--line);
+}
+.req-table td { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.facts, .how-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 7px; font-size: 0.92rem; }
+.faq-item h3 { margin: 16px 0 4px; font-size: 0.98rem; }
+.faq-item p { color: var(--ink-soft); font-size: 0.92rem; margin: 0; }
+.country-links {
+  list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 9px 22px; font-size: 0.92rem;
+}
+.country-links a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.country-links a:hover { text-decoration: underline; }
+.country-links a[aria-current="page"] { color: var(--ink); }
+.cl-size { color: var(--ink-soft); font-size: 0.8rem; white-space: nowrap; }
+.disclaimer { margin: 0; font-size: 0.8rem; color: var(--ink-soft); text-align: center; }

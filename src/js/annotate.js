@@ -8,6 +8,8 @@
  * plus a dashed guide at the country's minimum headroom line.
  */
 
+import { t } from './i18n.js';
+
 const LINE_W = 3;
 const TAG_FONT = '700 22px system-ui, sans-serif';
 
@@ -31,9 +33,9 @@ export function drawAnnotation(ctx, m, spec) {
   const headroomMm = spec.HAIR_TOP_FRAC * spec.OUT_H_MM;
 
   const lines = [
-    { y: hairY,  color: '#2563eb', label: `hair top — ${headroomMm.toFixed(1)} mm headroom` },
-    { y: eyeY,   color: '#f59e0b', label: `eye line — ${(m.eyeFrac * 100).toFixed(1)}%` },
-    { y: chinY,  color: '#dc2626', label: `chin — ${((m.chinFrac ?? spec.CHIN_POS_FRAC) * 100).toFixed(0)}%` },
+    { y: hairY,  color: '#2563eb', label: t('a.hair', { mm: headroomMm.toFixed(1) }) },
+    { y: eyeY,   color: '#f59e0b', label: t('a.eye', { pct: (m.eyeFrac * 100).toFixed(1) }) },
+    { y: chinY,  color: '#dc2626', label: t('a.chin', { pct: ((m.chinFrac ?? spec.CHIN_POS_FRAC) * 100).toFixed(0) }) },
   ];
 
   ctx.save();
@@ -47,7 +49,7 @@ export function drawAnnotation(ctx, m, spec) {
   ctx.lineTo(W, minHeadroomY);
   ctx.stroke();
   ctx.setLineDash([]);
-  drawTag(ctx, `min headroom ${spec.TOP_MARGIN_MIN_MM} mm`, minHeadroomY - 30, '#64748b', W);
+  drawTag(ctx, t('a.minHeadroom', { mm: spec.TOP_MARGIN_MIN_MM }), minHeadroomY - 30, '#64748b', W);
 
   // Main measurement lines, drawn over the photo with a light halo for legibility
   for (const l of lines) {
@@ -71,7 +73,7 @@ export function drawAnnotation(ctx, m, spec) {
   ctx.save();
   ctx.translate(W - 32, 60);
   ctx.rotate(Math.PI / 2);
-  ctx.fillText('mm scale', 0, 0);
+  ctx.fillText(t('a.scale'), 0, 0);
   ctx.restore();
 
   ctx.restore();

@@ -78,11 +78,15 @@ export function makeSpec(country) {
   };
 }
 
+import { t } from './i18n.js';
+
 // CDN URLs (no build step — loaded at runtime)
+const MEDIAPIPE_BUNDLE = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/vision_bundle.js';
 const MEDIAPIPE_WASM = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/wasm';
 const BG_REMOVAL_ESM = 'https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/dist/index.mjs';
 const ORT_ESM = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.bundle.min.mjs';
-const FACE_MODEL_PATH = 'assets/face_landmarker.task'; // served locally next to index.html
+// Resolved from this module's URL so it works from every page (/, /poland/, ...).
+const FACE_MODEL_PATH = new URL('../assets/face_landmarker.task', import.meta.url).href;
 
 // ---------------------------------------------------------------------------
 // Colour helpers
@@ -379,6 +383,16 @@ export async function getFaceLandmarker() {
   if (landmarkerInit) return landmarkerInit;
 
   landmarkerInit = (async () => {
+    // The MediaPipe bundle is loaded on demand, so page load stays light.
+    if (!window.Vision) {
+      await new Promise((resolve, reject) => {
+        const el = document.createElement('script');
+        el.src = MEDIAPIPE_BUNDLE;
+        el.onload = resolve;
+        el.onerror = () => reject(new Error('MediaPipe vision library failed to load.'));
+        document.head.append(el);
+      });
+    }
     const vision = window.Vision; // global from vision_bundle.js
     if (!vision) throw new Error('MediaPipe vision library failed to load.');
 
@@ -416,10 +430,7 @@ export async function detectFace(image, w, h) {
 
   const faces = result.faceLandmarks || [];
   if (!faces.length) {
-    throw new Error(
-      'No face detected. Use a clear, frontal photo of one person, ' +
-      'with the whole head inside the frame.'
-    );
+    throw new Error(t('ui.errNoFace'));
   }
   const p = faces[0]; // normalized 0–1 landmarks
 
@@ -746,14 +757,14 @@ export function validate(result, face, crop, jpegBytes, bgRemoved, spec) {
 
   // 1. Output dimensions
   add(
-    `Output size ${spec.OUT_W_MM}×${spec.OUT_H_MM} mm (${spec.OUT_W}×${spec.OUT_H} px)`,
+    t('v.outputSize', { w: spec.OUT_W_MM, h: spec.OUT_H_MM, pw: spec.OUT_W, ph: spec.OUT_H }),
     w === spec.OUT_W && h === spec.OUT_H,
-    `${w}×${h} px at ${spec.OUT_DPI} DPI`
+    t('v.outputSizeD', { pw: w, ph: h, dpi: spec.OUT_DPI })
   );
 
   // 2. File size
   const mb = jpegBytes / (1024 * 1024);
-  add('File size ≤ 2.5 MB', mb <= spec.MAX_FILE_MB, `${mb.toFixed(2)} MB`);
+  add(t('v.fileSize', { max: spec.MAX_FILE_MB }), mb <= spec.MAX_FILE_MB, t('v.fileSizeD', { mb: mb.toFixed(2) }));
 
   // 3. Background — mean of the strip above the hair must sit within
   //    BG_TOLERANCE (per channel) of the target background colour.
@@ -777,47 +788,47 @@ export function validate(result, face, crop, jpegBytes, bgRemoved, spec) {
       Math.abs(means[1] - bgg) <= tol &&
       Math.abs(means[2] - bgb) <= tol;
     add(
-      `Background ${spec.BG_HEX}`,
+      t('v.bg', { hex: spec.BG_HEX }),
       bgOk,
-      `strip mean RGB (${means.map((m) => m.toFixed(0)).join(',')}) — ` +
-      `need within ${tol} of ${bgr},${bgg},${bgb}`
+      t('v.bgD', { r: means[0].toFixed(0), g: means[1].toFixed(0), b: means[2].toFixed(0), tol, ref: `${bgr},${bgg},${bgb}` })
     );
   } else {
-    add(`Background ${spec.BG_HEX}`, true, 'strip too thin — verify visually');
+    add(t('v.bg', { hex: spec.BG_HEX }), true, t('v.bgThin'));
   }
 
   // 4. Head height (hair top to chin) in the final print
   const headHOutPx = crop.headH * scale;
   const headHmm = headHOutPx / spec.OUT_H * spec.OUT_H_MM;
   add(
-    `Head height ${spec.HEAD_H_MM_MIN}–${spec.HEAD_H_MM_MAX} mm`,
+    t('v.head', { min: spec.HEAD_H_MM_MIN, max: spec.HEAD_H_MM_MAX }),
     spec.HEAD_H_MM_MIN - 0.5 <= headHmm && headHmm <= spec.HEAD_H_MM_MAX + 0.5,
-    `${headHmm.toFixed(1)} mm (spec ${spec.HEAD_H_MM_MIN}–${spec.HEAD_H_MM_MAX} mm)`
+    t('v.headD', { mm: headHmm.toFixed(1), min: spec.HEAD_H_MM_MIN, max: spec.HEAD_H_MM_MAX })
   );
 
   // 5. Top margin ≥ spec minimum above the hair (by construction)
   const topMarginMm = spec.HAIR_TOP_FRAC * spec.OUT_H_MM;
   add(
-    `Top margin ≥ ${spec.TOP_MARGIN_MIN_MM} mm above hair`,
+    t('v.margin', { mm: spec.TOP_MARGIN_MIN_MM }),
     topMarginMm >= spec.TOP_MARGIN_MIN_MM - 0.05,
-    `${topMarginMm.toFixed(1)} mm (min ${spec.TOP_MARGIN_MIN_MM} mm)`
+    t('v.marginD', { v: topMarginMm.toFixed(1), mm: spec.TOP_MARGIN_MIN_MM })
   );
 
   // 6. Eye level (exact mapping through the crop)
   const eyeOutY = (face.eyeY - crop.cropY1) / crop.cropH * spec.OUT_H;
   const eyeFrac = eyeOutY / spec.OUT_H;
+  const eyeMin = (spec.EYE_LEVEL_MIN_FRAC * 100).toFixed(0);
+  const eyeMax = (spec.EYE_LEVEL_MAX_FRAC * 100).toFixed(0);
   add(
-    `Eye level ${(spec.EYE_LEVEL_MIN_FRAC * 100).toFixed(0)}–${(spec.EYE_LEVEL_MAX_FRAC * 100).toFixed(0)}% from top`,
+    t('v.eye', { min: eyeMin, max: eyeMax }),
     spec.EYE_LEVEL_MIN_FRAC <= eyeFrac && eyeFrac <= spec.EYE_LEVEL_MAX_FRAC,
-    `${(eyeFrac * 100).toFixed(1)}% from top (spec ` +
-    `${(spec.EYE_LEVEL_MIN_FRAC * 100).toFixed(0)}–${(spec.EYE_LEVEL_MAX_FRAC * 100).toFixed(0)}%)`
+    t('v.eyeD', { v: (eyeFrac * 100).toFixed(1), min: eyeMin, max: eyeMax })
   );
 
   // 7. Head tilt ≤ 5°
   add(
-    `Head tilt ≤ ${spec.TILT_MAX_DEG}°`,
+    t('v.tilt', { deg: spec.TILT_MAX_DEG }),
     face.tiltDeg <= spec.TILT_MAX_DEG,
-    `${face.tiltDeg.toFixed(1)}° (max ${spec.TILT_MAX_DEG}°)`
+    t('v.tiltD', { v: face.tiltDeg.toFixed(1), deg: spec.TILT_MAX_DEG })
   );
 
   // 8. Eyes open
@@ -826,20 +837,20 @@ export function validate(result, face, crop, jpegBytes, bgRemoved, spec) {
   if (blinkL !== undefined || blinkR !== undefined) {
     const vals = [blinkL, blinkR].filter((v) => v !== undefined);
     add(
-      'Eyes open',
+      t('v.eyes'),
       vals.every((v) => v < spec.BLINK_MAX),
-      `blink L ${(blinkL ?? 0).toFixed(2)} / R ${(blinkR ?? 0).toFixed(2)} (threshold < ${spec.BLINK_MAX})`
+      t('v.eyesD', { l: (blinkL ?? 0).toFixed(2), r: (blinkR ?? 0).toFixed(2), th: spec.BLINK_MAX })
     );
   } else {
-    add('Eyes open', true, 'unavailable — verify visually');
+    add(t('v.eyes'), true, t('v.unavailable'));
   }
 
   // 9. Mouth closed
   const jaw = face.blendshapes.jawOpen;
   if (jaw !== undefined) {
-    add('Mouth closed', jaw < spec.JAW_OPEN_MAX, `jawOpen ${jaw.toFixed(2)} (threshold < ${spec.JAW_OPEN_MAX})`);
+    add(t('v.mouth'), jaw < spec.JAW_OPEN_MAX, t('v.mouthD', { v: jaw.toFixed(2), th: spec.JAW_OPEN_MAX }));
   } else {
-    add('Mouth closed', true, 'unavailable — verify visually');
+    add(t('v.mouth'), true, t('v.unavailable'));
   }
 
   // 10. Colour image (R−G std-dev over the result)
@@ -852,7 +863,7 @@ export function validate(result, face, crop, jpegBytes, bgRemoved, spec) {
     }
   }
   const rgStd = Math.sqrt(Math.max(0, sumD2 / n2 - (sumD / n2) ** 2));
-  add('Colour image', rgStd > spec.COLOR_STD_MIN, `R−G std ${rgStd.toFixed(1)} (need > ${spec.COLOR_STD_MIN})`);
+  add(t('v.colour'), rgStd > spec.COLOR_STD_MIN, t('v.colourD', { v: rgStd.toFixed(1), th: spec.COLOR_STD_MIN }));
 
   void bgRemoved;
   return {

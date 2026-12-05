@@ -22,6 +22,11 @@ validated, with nothing ever leaving your device.
    height, top margin, eye level, tilt, eyes open, mouth closed, colour
    image), each with measured numbers.
 
+The site is multilingual: every country has its own static page in that
+country's language (English, Polish, German, French, Dutch, Japanese, Chinese),
+with hreflang links and a generated sitemap. Translations are machine-assisted
+and need native-speaker review; corrections are welcome.
+
 Output: a JPEG at the country's dimensions (600 DPI) under 2.5 MB, plus an
 optional 4-up/6-up print sheet (10×15 cm at 300 DPI) and a measurement
 overlay you can toggle on the result.
@@ -53,7 +58,7 @@ height from the bottom (31–46% from the top).
 Notes: the US 2×2 in digital submission format additionally needs a JPEG
 under 240 KB (this app targets the print spec). Australia also accepts plain
 white. Specs are stored in `src/js/countries.js` — add a country by adding an
-entry there.
+entry there, plus a page entry in `tools/build-pages.mjs`.
 
 ## Run locally
 
@@ -83,8 +88,10 @@ background remover falls back to an anthropometric hair-top estimate.
 
 Requires Node.js plus `terser` and `clean-css-cli` (installed automatically
 via `npm install -g` if missing). The script minifies and obfuscates the
-source modules into `dist/` (JS, CSS, rewritten `index.html`, and the face
-landmark model) and prints the output sizes. `src/` stays the editable
+source modules into `dist/` (JS, CSS, generated pages, and the face
+landmark model), validates the translation dictionaries
+(`tools/check-i18n.mjs`), and generates one HTML page per country plus
+`sitemap.xml` (`tools/build-pages.mjs`). `src/` stays the editable
 source; `dist/` is the deploy-ready artifact and is git-ignored.
 
 ## Deploy to GitHub Pages
@@ -106,6 +113,8 @@ copied to the site root by the build.
 
 - No uploads, no server, no analytics. Photos are processed with
   Canvas/WebGL APIs entirely inside your browser tab.
+- The AI models load only when you first interact with the upload area (not
+  on page load), which keeps the page fast.
 - The face landmark model (~3.6 MB) is served from this site; the background
   removal model (~50 MB) is fetched once from the IMGly CDN and cached by the
   browser.
@@ -114,7 +123,12 @@ copied to the site root by the build.
 
 ## Repository layout
 ```
-src/               editable source (index.html, css/, js/, coi-sw.js, robots.txt, sitemap.xml, og-image.png)
+src/index.html     page TEMPLATE ({{name}}, {{t:key}}, {{html:name}} tokens)
+src/i18n/          per-language dictionaries (en is the fallback)
+src/js/            app, passport, annotate, sheet, countries, i18n modules
+src/css/           stylesheet
+src/coi-sw.js      service worker adding COOP/COEP on GitHub Pages
+tools/             build-pages.mjs (page + sitemap generator), check-i18n.mjs
 deploy/README.md   README shown on the deploy repo (copied into dist/ by the build)
 dist/              build output (generated — do not edit)
 build.sh           build script
